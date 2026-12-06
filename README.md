@@ -52,14 +52,19 @@ GitHub orgs I own:
 
 - [antora-supplemental](https://github.com/antora-supplemental)
 - [connectome-fs](https://github.com/connectome-fs)
+- [Desktop-Tooling](https://github.com/Desktop-Tooling)
 - [dev-centr](https://github.com/dev-centr)
 - [dlang-supplemental](https://github.com/dlang-supplemental)
 - [FoodTruckNerdz](https://github.com/FoodTruckNerdz)
 - [formatte](https://github.com/formatte)
+- [FreeCLI](https://github.com/FreeCLI)
 - [HCI-Nerdz](https://github.com/HCI-Nerdz)
 - [LinxPhotos](https://github.com/LinxPhotos)
 - [nonprofit-resources](https://github.com/nonprofit-resources)
-- [openshellorg](https://github.com/openshellorg)
+- [openshellorg](https://github.com/openshellorg) (site host; code lives in FreeCLI)
+- [PolyglotScan](https://github.com/PolyglotScan)
+- [RepoLab-dev](https://github.com/RepoLab-dev)
+- [userdata-cloud](https://github.com/userdata-cloud)
 
 Historical:
 
