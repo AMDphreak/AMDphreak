@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ryan Johnson&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 6, Total Commits  (last year) : 7890, Total PRs: 250, Total Issues: 441, Contributed to (last year): 378</desc>
+        <desc id="descId">Total Stars Earned: 6, Total Commits  (last year) : 7882, Total PRs: 250, Total Issues: 441, Contributed to (last year): 378</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 105.18735657877198;
+        stroke-dashoffset: 105.18735657906876;
       }
     }
   
