@@ -114,7 +114,7 @@
     },
     {
       "axis": "Change Intent",
-      "metricLabel": "Capabilities · Craft · Fixes (n=302)",
+      "metricLabel": "New · Craft · Fixes (n=302)",
       "rawValue": "26% · 38% · 36%",
       "barSegments": [
         {
@@ -141,7 +141,7 @@
     },
     {
       "axis": "Follow-Through",
-      "metricLabel": "Releases · Graduated Repos · Docs/CI",
+      "metricLabel": "Releases · Graduated · Docs/CI",
       "rawValue": "677 · 224 · 97%",
       "barSegments": [
         {
@@ -162,7 +162,7 @@
     },
     {
       "axis": "Stack & Leverage",
-      "metricLabel": "Layers · Orgs · Stars (Personal+Orgs)",
+      "metricLabel": "Layers · Orgs · Combined Stars",
       "rawValue": "D · 27 orgs · 40★",
       "barSegments": [
         {
@@ -195,7 +195,7 @@
     },
     {
       "axis": "Cadence & Reach",
-      "metricLabel": "Active Weeks · Peak Streak · Upstream",
+      "metricLabel": "Active Weeks · Streak · Upstream",
       "rawValue": "50/53w · 25w · 1%",
       "barSegments": [
         {

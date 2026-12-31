@@ -120,93 +120,93 @@
   <line x1="24" y1="224" x2="836" y2="224" class="stroke-subtle" stroke-width="1" />
 
   <text x="36" y="215" class="font-sans text-subtle" font-size="10" font-weight="700">AXIS</text>
-  <text x="182" y="215" class="font-sans text-subtle" font-size="10" font-weight="700">PROPORTIONS &amp; RECEIPTS</text>
-  <text x="472" y="215" class="font-sans text-subtle" font-size="10" font-weight="700">INTERPRETED MEANING</text>
+  <text x="220" y="215" class="font-sans text-subtle" font-size="10" font-weight="700">PROPORTIONS &amp; RECEIPTS</text>
+  <text x="468" y="215" class="font-sans text-subtle" font-size="10" font-weight="700">INTERPRETED MEANING</text>
 
   
       <g transform="translate(0, 224)">
         <text x="36" y="22" class="font-sans text-main" font-size="12" font-weight="600">Work Shape</text>
-        <text x="36" y="38" class="font-sans text-subtle" font-size="9.2">Commits · PRs · Reviews · Issues</text>
+        <text x="36" y="38" class="font-sans text-subtle" font-size="9.5">Commits · PRs · Reviews · Issues</text>
 
-        <g transform="translate(182, 12)">
+        <g transform="translate(220, 12)">
           
-          <defs><clipPath id="sig-bar-clip-0"><rect x="0" y="0" width="262" height="8" rx="4" /></clipPath></defs>
-          <rect x="0" y="0" width="262" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-0)"><rect x="0.00" y="0" width="250.37" height="8" class="seg-accent" /><rect x="250.37" y="0" width="6.84" height="8" class="seg-blue" /><rect x="257.21" y="0" width="4.79" height="8" class="seg-amber" /></g>
+          <defs><clipPath id="sig-bar-clip-0"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
+          <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
+          <g clip-path="url(#sig-bar-clip-0)"><rect x="0.00" y="0" width="217.88" height="8" class="seg-accent" /><rect x="217.88" y="0" width="5.95" height="8" class="seg-blue" /><rect x="223.83" y="0" width="4.17" height="8" class="seg-amber" /></g>
         
           <text x="0" y="25" class="font-mono text-muted" font-size="10.5">9,297 · 254 · 0 · 178</text>
         </g>
 
-        <text x="472" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">High-Output Solo Architect</text>
-        <text x="472" y="38" class="font-sans text-muted" font-size="9.5">Drives direct implementation at scale while still shipping via PRs and issues.</text>
+        <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">High-Output Solo Architect</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">Drives direct implementation at scale while still shipping via PRs and issues.</text>
         <line x1="24" y1="276" x2="836" y2="276" class="stroke-subtle" stroke-width="1" />
       </g>
       <g transform="translate(0, 276)">
         <text x="36" y="22" class="font-sans text-main" font-size="12" font-weight="600">Change Intent</text>
-        <text x="36" y="38" class="font-sans text-subtle" font-size="9.2">Capabilities · Craft · Fixes (n=302)</text>
+        <text x="36" y="38" class="font-sans text-subtle" font-size="9.5">New · Craft · Fixes (n=302)</text>
 
-        <g transform="translate(182, 12)">
+        <g transform="translate(220, 12)">
           
-          <defs><clipPath id="sig-bar-clip-1"><rect x="0" y="0" width="262" height="8" rx="4" /></clipPath></defs>
-          <rect x="0" y="0" width="262" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-1)"><rect x="0.00" y="0" width="68.54" height="8" class="seg-teal" /><rect x="68.54" y="0" width="99.77" height="8" class="seg-violet" /><rect x="168.30" y="0" width="93.70" height="8" class="seg-amber" /></g>
+          <defs><clipPath id="sig-bar-clip-1"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
+          <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
+          <g clip-path="url(#sig-bar-clip-1)"><rect x="0.00" y="0" width="59.64" height="8" class="seg-teal" /><rect x="59.64" y="0" width="86.82" height="8" class="seg-violet" /><rect x="146.46" y="0" width="81.54" height="8" class="seg-amber" /></g>
         
           <text x="0" y="25" class="font-mono text-muted" font-size="10.5">26% · 38% · 36%</text>
         </g>
 
-        <text x="472" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Balanced Feature Builder</text>
-        <text x="472" y="38" class="font-sans text-muted" font-size="9.5">26% new · 38% craft · 36% fixes (n=302).</text>
+        <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Balanced Feature Builder</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">26% new · 38% craft · 36% fixes (n=302).</text>
         <line x1="24" y1="328" x2="836" y2="328" class="stroke-subtle" stroke-width="1" />
       </g>
       <g transform="translate(0, 328)">
         <text x="36" y="22" class="font-sans text-main" font-size="12" font-weight="600">Follow-Through</text>
-        <text x="36" y="38" class="font-sans text-subtle" font-size="9.2">Releases · Graduated Repos · Docs/CI</text>
+        <text x="36" y="38" class="font-sans text-subtle" font-size="9.5">Releases · Graduated · Docs/CI</text>
 
-        <g transform="translate(182, 12)">
+        <g transform="translate(220, 12)">
           
-          <defs><clipPath id="sig-bar-clip-2"><rect x="0" y="0" width="262" height="8" rx="4" /></clipPath></defs>
-          <rect x="0" y="0" width="262" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-2)"><rect x="0.00" y="0" width="185.72" height="8" class="seg-teal" /><rect x="185.72" y="0" width="76.28" height="8" class="seg-muted" /></g>
+          <defs><clipPath id="sig-bar-clip-2"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
+          <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
+          <g clip-path="url(#sig-bar-clip-2)"><rect x="0.00" y="0" width="161.62" height="8" class="seg-teal" /><rect x="161.62" y="0" width="66.38" height="8" class="seg-muted" /></g>
         
           <text x="0" y="25" class="font-mono text-muted" font-size="10.5">677 · 224 · 97%</text>
         </g>
 
-        <text x="472" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Production Shipper</text>
-        <text x="472" y="38" class="font-sans text-muted" font-size="9.5">677 releases shipped; 97% of active repos have docs/CI.</text>
+        <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Production Shipper</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">677 releases shipped; 97% of active repos have docs/CI.</text>
         <line x1="24" y1="380" x2="836" y2="380" class="stroke-subtle" stroke-width="1" />
       </g>
       <g transform="translate(0, 380)">
         <text x="36" y="22" class="font-sans text-main" font-size="12" font-weight="600">Stack &amp; Leverage</text>
-        <text x="36" y="38" class="font-sans text-subtle" font-size="9.2">Layers · Orgs · Stars (Personal+Org…</text>
+        <text x="36" y="38" class="font-sans text-subtle" font-size="9.5">Layers · Orgs · Combined Stars</text>
 
-        <g transform="translate(182, 12)">
+        <g transform="translate(220, 12)">
           
-          <defs><clipPath id="sig-bar-clip-3"><rect x="0" y="0" width="262" height="8" rx="4" /></clipPath></defs>
-          <rect x="0" y="0" width="262" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-3)"><rect x="0.00" y="0" width="128.57" height="8" class="seg-accent" /><rect x="128.57" y="0" width="123.10" height="8" class="seg-blue" /><rect x="251.68" y="0" width="6.13" height="8" class="seg-violet" /><rect x="257.81" y="0" width="2.07" height="8" class="seg-teal" /></g>
+          <defs><clipPath id="sig-bar-clip-3"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
+          <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
+          <g clip-path="url(#sig-bar-clip-3)"><rect x="0.00" y="0" width="111.89" height="8" class="seg-accent" /><rect x="111.89" y="0" width="107.13" height="8" class="seg-blue" /><rect x="219.02" y="0" width="5.33" height="8" class="seg-violet" /><rect x="224.35" y="0" width="1.80" height="8" class="seg-teal" /></g>
         
           <text x="0" y="25" class="font-mono text-muted" font-size="10.5">D · 27 orgs · 40★</text>
         </g>
 
-        <text x="472" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Ecosystem Systems Architect</text>
-        <text x="472" y="38" class="font-sans text-muted" font-size="9.5">Systems 49% · Web / UI 47% · Tooling 2% across 27 orgs (40★).</text>
+        <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Ecosystem Systems Architect</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">Systems 49% · Web / UI 47% · Tooling 2% across 27 orgs (40★).</text>
         <line x1="24" y1="432" x2="836" y2="432" class="stroke-subtle" stroke-width="1" />
       </g>
       <g transform="translate(0, 432)">
         <text x="36" y="22" class="font-sans text-main" font-size="12" font-weight="600">Cadence &amp; Reach</text>
-        <text x="36" y="38" class="font-sans text-subtle" font-size="9.2">Active Weeks · Peak Streak · Upstre…</text>
+        <text x="36" y="38" class="font-sans text-subtle" font-size="9.5">Active Weeks · Streak · Upstream</text>
 
-        <g transform="translate(182, 12)">
+        <g transform="translate(220, 12)">
           
-          <defs><clipPath id="sig-bar-clip-4"><rect x="0" y="0" width="262" height="8" rx="4" /></clipPath></defs>
-          <rect x="0" y="0" width="262" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-4)"><rect x="0.00" y="0" width="247.17" height="8" class="seg-blue" /><rect x="247.17" y="0" width="14.83" height="8" class="seg-muted" /></g>
+          <defs><clipPath id="sig-bar-clip-4"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
+          <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
+          <g clip-path="url(#sig-bar-clip-4)"><rect x="0.00" y="0" width="215.09" height="8" class="seg-blue" /><rect x="215.09" y="0" width="12.91" height="8" class="seg-muted" /></g>
         
           <text x="0" y="25" class="font-mono text-muted" font-size="10.5">50/53w · 25w · 1%</text>
         </g>
 
-        <text x="472" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Sustained Year-Round Execution</text>
-        <text x="472" y="38" class="font-sans text-muted" font-size="9.5">25w peak streak · 1% external upstream commits.</text>
+        <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Sustained Year-Round Execution</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">25w peak streak · 1% external upstream commits.</text>
         
       </g>
 
