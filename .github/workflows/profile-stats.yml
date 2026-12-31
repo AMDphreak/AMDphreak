@@ -19,34 +19,22 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v2.1.0
+      - name: Generate org-inclusive profile snapshot
+        uses: dev-centr/profile-snapshot@v1
         with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical&hide_border=true
-          path: profile/stats.svg
+          username: ${{ github.repository_owner }}
+          orgs: dev-centr,dlang-supplemental,FreeCLI,Desktop-Tooling,antora-supplemental,HCI-Nerdz,FoodTruckNerdz,PolyglotScan,RepoLab-dev,connectome-fs,formatte,LinxPhotos,nonprofit-resources,openshellorg,userdata-cloud
+          exclude-repos: gso-site
+          years: "2026,2025"
+          generate-web: "true"
+          out-dir: profile
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@v2.1.0
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=radical&hide_border=true&hide=html,markdown
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate streak card
-        uses: DenverCoder1/github-readme-streak-stats@v1.8.0
-        with:
-          options: user=${{ github.repository_owner }}&theme=radical&hide_border=true&disable_animations=true
-          path: profile/streak.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Commit cards
+      - name: Commit snapshot assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add profile/snapshot*.svg profile/snapshot.json profile/years/*.json profile/explorer/index.html
           git diff --cached --quiet && exit 0
-          git commit -m "chore: refresh profile stats cards"
+          git commit -m "chore: refresh profile snapshot"
           git push

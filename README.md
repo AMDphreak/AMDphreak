@@ -134,10 +134,19 @@ Programming is math. **Lisp** and **Haskell** are the usual on-ramps if you want
 
 ## GitHub Snapshot
 
-![GitHub Stats](./profile/stats.svg)
-![Top languages](./profile/top-langs.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snapshot-overview.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/snapshot-overview.light.svg">
+  <img alt="AMDphreak developer effectiveness snapshot" src="./profile/snapshot-overview.svg">
+</picture>
 
-![GitHub Streak](./profile/streak.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snapshot-heatmap.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/snapshot-heatmap.light.svg">
+  <img alt="AMDphreak org-stratified activity heatmap" src="./profile/snapshot-heatmap.svg">
+</picture>
+
+<sub>Generated daily by [profile-snapshot](https://github.com/dev-centr/profile-snapshot) across personal repositories and all owned organizations &middot; Receipts: [`profile/snapshot.json`](./profile/snapshot.json) &middot; Static multi-year explorer: [`profile/explorer/index.html`](./profile/explorer/index.html)</sub>
 
 ---
 
