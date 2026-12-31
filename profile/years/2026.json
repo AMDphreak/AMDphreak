@@ -370,15 +370,15 @@
     "2026-12-30",
     "2026-12-31"
   ],
-  "totalContributions": 11159,
+  "totalContributions": 11405,
   "totals": {
-    "totalCommits": 9297,
-    "totalPRs": 254,
-    "totalIssues": 178,
+    "totalCommits": 9514,
+    "totalPRs": 263,
+    "totalIssues": 181,
     "totalReviews": 0,
-    "totalNewRepos": 58,
-    "restrictedCount": 1337,
-    "calendarTotal": 11159
+    "totalNewRepos": 63,
+    "restrictedCount": 1349,
+    "calendarTotal": 11405
   },
   "dailyTotals": [
     0,
@@ -396,8 +396,8 @@
     0,
     0,
     0,
-    3,
-    0,
+    2,
+    1,
     0,
     11,
     0,
@@ -411,14 +411,14 @@
     0,
     24,
     4,
-    5,
-    69,
+    4,
+    70,
     2,
     0,
     12,
     0,
-    1,
-    6,
+    0,
+    7,
     7,
     79,
     1,
@@ -431,8 +431,8 @@
     17,
     0,
     9,
-    3,
-    4,
+    2,
+    5,
     9,
     0,
     0,
@@ -441,12 +441,12 @@
     8,
     1,
     0,
-    13,
-    30,
+    11,
+    32,
     10,
     75,
-    19,
-    39,
+    18,
+    40,
     32,
     2,
     1,
@@ -492,8 +492,8 @@
     0,
     0,
     0,
-    8,
-    0,
+    7,
+    1,
     0,
     26,
     104,
@@ -581,14 +581,14 @@
     23,
     0,
     0,
-    8,
-    29,
+    7,
+    30,
     38,
-    16,
-    92,
-    172,
-    12,
-    12,
+    14,
+    93,
+    173,
+    9,
+    15,
     36,
     12,
     8,
@@ -598,8 +598,8 @@
     45,
     11,
     14,
-    347,
-    160,
+    346,
+    161,
     104,
     39,
     56,
@@ -609,8 +609,8 @@
     1,
     25,
     30,
-    51,
-    168,
+    50,
+    169,
     69,
     35,
     10,
@@ -632,8 +632,8 @@
     0,
     36,
     155,
-    92,
-    210,
+    91,
+    211,
     7,
     9,
     13,
@@ -641,8 +641,8 @@
     46,
     5,
     70,
-    31,
-    3,
+    30,
+    4,
     0,
     15,
     0,
@@ -680,8 +680,8 @@
     58,
     80,
     231,
-    43,
-    7,
+    42,
+    8,
     12,
     41,
     32,
@@ -714,13 +714,13 @@
     0,
     2,
     138,
-    78,
+    80,
     148,
     4,
-    85,
     84,
+    85,
     194,
-    115,
+    116,
     42,
     10,
     37,
@@ -734,26 +734,26 @@
     15,
     342,
     34,
-    29,
-    109,
+    28,
+    110,
+    119,
     117,
-    116,
-    52,
+    54,
     105,
-    59,
-    61,
+    60,
+    60,
     171,
-    118,
-    53,
-    0
+    157,
+    76,
+    176
   ],
   "orgLanes": [
     {
       "org": "dev-centr",
-      "rawCommits": 3269,
-      "decayedAuc": 2076.49,
-      "share": 0.3882526143350103,
-      "activeDays": 165,
+      "rawCommits": 3422,
+      "decayedAuc": 2228.23,
+      "share": 0.4017713163448952,
+      "activeDays": 166,
       "colorIndex": 0,
       "dailyCounts": [
         0,
@@ -1089,12 +1089,12 @@
         0,
         2,
         38,
-        17,
+        19,
         96,
         4,
         25,
         40,
-        32,
+        33,
         51,
         22,
         1,
@@ -1111,46 +1111,46 @@
         17,
         19,
         33,
-        45,
+        48,
         62,
-        42,
+        44,
         64,
-        33,
+        34,
         16,
         98,
-        95,
-        30,
-        0
+        133,
+        47,
+        89
       ],
       "topRepos": [
         {
           "name": "dev-centr/agent-rules",
-          "commits": 412
+          "commits": 420
         },
         {
           "name": "dev-centr/docs",
-          "commits": 373
+          "commits": 378
         },
         {
           "name": "dev-centr/devhome",
-          "commits": 283
+          "commits": 291
         },
         {
           "name": "dev-centr/devcentr.org",
-          "commits": 252
+          "commits": 270
         },
         {
           "name": "dev-centr/general-knowledge",
-          "commits": 213
+          "commits": 215
         }
       ]
     },
     {
       "org": "antora-supplemental",
-      "rawCommits": 1661,
-      "decayedAuc": 949.92,
-      "share": 0.17761071130324935,
-      "activeDays": 101,
+      "rawCommits": 1665,
+      "decayedAuc": 953.91,
+      "share": 0.17199909210548942,
+      "activeDays": 102,
       "colorIndex": 1,
       "dailyCounts": [
         0,
@@ -1516,17 +1516,17 @@
         1,
         11,
         7,
-        10,
-        0
+        11,
+        3
       ],
       "topRepos": [
         {
           "name": "antora-supplemental/valentus-theme",
-          "commits": 216
+          "commits": 217
         },
         {
           "name": "antora-supplemental/facto-stack",
-          "commits": 203
+          "commits": 205
         },
         {
           "name": "antora-supplemental/docs",
@@ -1544,10 +1544,10 @@
     },
     {
       "org": "dlang-supplemental",
-      "rawCommits": 776,
-      "decayedAuc": 497.37,
-      "share": 0.09299578117700286,
-      "activeDays": 82,
+      "rawCommits": 796,
+      "decayedAuc": 517.35,
+      "share": 0.09328251832696303,
+      "activeDays": 83,
       "colorIndex": 2,
       "dailyCounts": [
         0,
@@ -1913,8 +1913,8 @@
         2,
         27,
         1,
-        3,
-        0
+        7,
+        16
       ],
       "topRepos": [
         {
@@ -1923,7 +1923,7 @@
         },
         {
           "name": "dlang-supplemental/dui",
-          "commits": 82
+          "commits": 90
         },
         {
           "name": "dlang-supplemental/tgc",
@@ -1941,10 +1941,10 @@
     },
     {
       "org": "FreeCLI",
-      "rawCommits": 704,
-      "decayedAuc": 470.97,
-      "share": 0.08806013131357553,
-      "activeDays": 68,
+      "rawCommits": 705,
+      "decayedAuc": 471.97,
+      "share": 0.08510109875065713,
+      "activeDays": 69,
       "colorIndex": 3,
       "dailyCounts": [
         0,
@@ -2311,12 +2311,12 @@
         10,
         6,
         0,
-        0
+        1
       ],
       "topRepos": [
         {
           "name": "FreeCLI/docs",
-          "commits": 152
+          "commits": 153
         },
         {
           "name": "FreeCLI/shell-architecture",
@@ -2338,10 +2338,10 @@
     },
     {
       "org": "HCI-Nerdz",
-      "rawCommits": 637,
-      "decayedAuc": 366.81,
-      "share": 0.06858465531243586,
-      "activeDays": 59,
+      "rawCommits": 639,
+      "decayedAuc": 368.81,
+      "share": 0.0665002325506839,
+      "activeDays": 60,
       "colorIndex": 4,
       "dailyCounts": [
         0,
@@ -2708,7 +2708,7 @@
         0,
         3,
         1,
-        0
+        2
       ],
       "topRepos": [
         {
@@ -2717,7 +2717,7 @@
         },
         {
           "name": "HCI-Nerdz/docs",
-          "commits": 166
+          "commits": 167
         },
         {
           "name": "HCI-Nerdz/context-edge",
@@ -2735,10 +2735,10 @@
     },
     {
       "org": "Desktop-Tooling",
-      "rawCommits": 402,
-      "decayedAuc": 259.57,
-      "share": 0.04853260647045368,
-      "activeDays": 55,
+      "rawCommits": 408,
+      "decayedAuc": 265.57,
+      "share": 0.04788427667247651,
+      "activeDays": 56,
       "colorIndex": 5,
       "dailyCounts": [
         0,
@@ -3105,7 +3105,7 @@
         10,
         0,
         0,
-        0
+        6
       ],
       "topRepos": [
         {
@@ -3114,7 +3114,7 @@
         },
         {
           "name": "Desktop-Tooling/docs",
-          "commits": 45
+          "commits": 47
         },
         {
           "name": "Desktop-Tooling/scribe",
@@ -3132,10 +3132,10 @@
     },
     {
       "org": "AMDphreak",
-      "rawCommits": 488,
-      "decayedAuc": 240.2,
-      "share": 0.04491181102156665,
-      "activeDays": 97,
+      "rawCommits": 495,
+      "decayedAuc": 247.21,
+      "share": 0.04457391046936696,
+      "activeDays": 98,
       "colorIndex": 6,
       "dailyCounts": [
         0,
@@ -3501,17 +3501,17 @@
         0,
         2,
         2,
-        2,
-        0
+        1,
+        8
       ],
       "topRepos": [
         {
           "name": "AMDphreak/amdphreak.github.io",
-          "commits": 180
+          "commits": 179
         },
         {
           "name": "AMDphreak/.issues",
-          "commits": 107
+          "commits": 113
         },
         {
           "name": "AMDphreak/site-downloader",
@@ -3523,7 +3523,7 @@
         },
         {
           "name": "AMDphreak/AMDphreak",
-          "commits": 32
+          "commits": 34
         }
       ]
     },
@@ -3531,7 +3531,7 @@
       "org": "LinxPhotos",
       "rawCommits": 246,
       "decayedAuc": 130.5,
-      "share": 0.02440021797852106,
+      "share": 0.023530350669717922,
       "activeDays": 33,
       "colorIndex": 7,
       "dailyCounts": [
@@ -3928,7 +3928,7 @@
       "org": "FoodTruckNerdz",
       "rawCommits": 303,
       "decayedAuc": 121.09,
-      "share": 0.0226406791387248,
+      "share": 0.02183353935623538,
       "activeDays": 42,
       "colorIndex": 8,
       "dailyCounts": [
@@ -4325,7 +4325,7 @@
       "org": "connectome-fs",
       "rawCommits": 117,
       "decayedAuc": 68.84,
-      "share": 0.01287045054034909,
+      "share": 0.012411619222347237,
       "activeDays": 29,
       "colorIndex": 9,
       "dailyCounts": [
@@ -4719,11 +4719,11 @@
       ]
     },
     {
-      "org": "Other (18)",
-      "rawCommits": 289,
-      "decayedAuc": 166.54,
-      "share": 0.031138834770077235,
-      "activeDays": 52,
+      "org": "Other (19)",
+      "rawCommits": 295,
+      "decayedAuc": 172.54,
+      "share": 0.031110592603786857,
+      "activeDays": 53,
       "colorIndex": 10,
       "dailyCounts": [
         0,
@@ -5090,7 +5090,7 @@
         4,
         0,
         0,
-        0
+        6
       ],
       "topRepos": [
         {
@@ -5119,79 +5119,79 @@
   "allOrgs": [
     {
       "org": "dev-centr",
-      "rawCommits": 3269,
-      "decayedAuc": 2076.49,
-      "share": 0.3882526143350103,
-      "activeDays": 165,
-      "peak30dCommits": 1064,
-      "daysSinceLastCommit": 1,
+      "rawCommits": 3422,
+      "decayedAuc": 2228.23,
+      "share": 0.4017713163448952,
+      "activeDays": 166,
+      "peak30dCommits": 1126,
+      "daysSinceLastCommit": 0,
       "significant": true
     },
     {
       "org": "antora-supplemental",
-      "rawCommits": 1661,
-      "decayedAuc": 949.92,
-      "share": 0.17761071130324935,
-      "activeDays": 101,
+      "rawCommits": 1665,
+      "decayedAuc": 953.91,
+      "share": 0.17199909210548942,
+      "activeDays": 102,
       "peak30dCommits": 819,
-      "daysSinceLastCommit": 1,
+      "daysSinceLastCommit": 0,
       "significant": true
     },
     {
       "org": "dlang-supplemental",
-      "rawCommits": 776,
-      "decayedAuc": 497.37,
-      "share": 0.09299578117700286,
-      "activeDays": 82,
+      "rawCommits": 796,
+      "decayedAuc": 517.35,
+      "share": 0.09328251832696303,
+      "activeDays": 83,
       "peak30dCommits": 276,
-      "daysSinceLastCommit": 1,
+      "daysSinceLastCommit": 0,
       "significant": true
     },
     {
       "org": "FreeCLI",
-      "rawCommits": 704,
-      "decayedAuc": 470.97,
-      "share": 0.08806013131357553,
-      "activeDays": 68,
+      "rawCommits": 705,
+      "decayedAuc": 471.97,
+      "share": 0.08510109875065713,
+      "activeDays": 69,
       "peak30dCommits": 257,
-      "daysSinceLastCommit": 2,
+      "daysSinceLastCommit": 0,
       "significant": true
     },
     {
       "org": "HCI-Nerdz",
-      "rawCommits": 637,
-      "decayedAuc": 366.81,
-      "share": 0.06858465531243586,
-      "activeDays": 59,
+      "rawCommits": 639,
+      "decayedAuc": 368.81,
+      "share": 0.0665002325506839,
+      "activeDays": 60,
       "peak30dCommits": 301,
-      "daysSinceLastCommit": 1,
+      "daysSinceLastCommit": 0,
       "significant": true
     },
     {
       "org": "Desktop-Tooling",
-      "rawCommits": 402,
-      "decayedAuc": 259.57,
-      "share": 0.04853260647045368,
-      "activeDays": 55,
+      "rawCommits": 408,
+      "decayedAuc": 265.57,
+      "share": 0.04788427667247651,
+      "activeDays": 56,
       "peak30dCommits": 168,
-      "daysSinceLastCommit": 3,
+      "daysSinceLastCommit": 0,
       "significant": true
     },
     {
       "org": "AMDphreak",
-      "rawCommits": 488,
-      "decayedAuc": 240.2,
-      "share": 0.04491181102156665,
-      "activeDays": 97,
+      "rawCommits": 495,
+      "decayedAuc": 247.21,
+      "share": 0.04457391046936696,
+      "activeDays": 98,
       "peak30dCommits": 115,
-      "daysSinceLastCommit": 1,
+      "daysSinceLastCommit": 0,
       "significant": true
     },
     {
       "org": "LinxPhotos",
       "rawCommits": 246,
       "decayedAuc": 130.5,
-      "share": 0.02440021797852106,
+      "share": 0.023530350669717922,
       "activeDays": 33,
       "peak30dCommits": 116,
       "daysSinceLastCommit": 5,
@@ -5201,7 +5201,7 @@
       "org": "FoodTruckNerdz",
       "rawCommits": 303,
       "decayedAuc": 121.09,
-      "share": 0.0226406791387248,
+      "share": 0.02183353935623538,
       "activeDays": 42,
       "peak30dCommits": 93,
       "daysSinceLastCommit": 10,
@@ -5211,7 +5211,7 @@
       "org": "connectome-fs",
       "rawCommits": 117,
       "decayedAuc": 68.84,
-      "share": 0.01287045054034909,
+      "share": 0.012411619222347237,
       "activeDays": 29,
       "peak30dCommits": 71,
       "daysSinceLastCommit": 4,
@@ -5221,7 +5221,7 @@
       "org": "userdata-cloud",
       "rawCommits": 75,
       "decayedAuc": 49.59,
-      "share": 0.009272305113633769,
+      "share": 0.008941747611946767,
       "activeDays": 11,
       "peak30dCommits": 49,
       "daysSinceLastCommit": 13,
@@ -5231,7 +5231,7 @@
       "org": "nonprofit-resources",
       "rawCommits": 86,
       "decayedAuc": 44.79,
-      "share": 0.008374909458845848,
+      "share": 0.008076344095255691,
       "activeDays": 21,
       "peak30dCommits": 61,
       "daysSinceLastCommit": 3,
@@ -5239,59 +5239,69 @@
     },
     {
       "org": "RepoLab-dev",
-      "rawCommits": 40,
-      "decayedAuc": 22.6,
-      "share": 0.004225361192757977,
-      "activeDays": 12,
+      "rawCommits": 41,
+      "decayedAuc": 23.6,
+      "share": 0.004255036596847075,
+      "activeDays": 13,
       "peak30dCommits": 24,
-      "daysSinceLastCommit": 13,
+      "daysSinceLastCommit": 0,
       "significant": false
     },
     {
       "org": "PolyglotScan",
       "rawCommits": 22,
       "decayedAuc": 12.99,
-      "share": 0.0024292983013170966,
+      "share": 0.002342693862885157,
       "activeDays": 9,
       "peak30dCommits": 13,
       "daysSinceLastCommit": 6,
       "significant": false
     },
     {
+      "org": "gelenmedya",
+      "rawCommits": 11,
+      "decayedAuc": 10.62,
+      "share": 0.0019151477807630225,
+      "activeDays": 5,
+      "peak30dCommits": 11,
+      "daysSinceLastCommit": 0,
+      "significant": false
+    },
+    {
       "org": "formatte",
       "rawCommits": 18,
       "decayedAuc": 10.12,
-      "share": 0.001891453429916979,
+      "share": 0.0018240231509638696,
       "activeDays": 7,
       "peak30dCommits": 8,
       "daysSinceLastCommit": 13,
       "significant": false
     },
     {
-      "org": "gelenmedya",
-      "rawCommits": 10,
-      "decayedAuc": 9.62,
-      "share": 0.0017989716348908865,
-      "activeDays": 4,
-      "peak30dCommits": 10,
-      "daysSinceLastCommit": 3,
-      "significant": false
-    },
-    {
       "org": "dlang",
       "rawCommits": 10,
       "decayedAuc": 6.52,
-      "share": 0.001219732959181968,
+      "share": 0.0011762495022884236,
       "activeDays": 6,
       "peak30dCommits": 6,
       "daysSinceLastCommit": 24,
       "significant": false
     },
     {
+      "org": "NerdzIndustries",
+      "rawCommits": 4,
+      "decayedAuc": 4,
+      "share": 0.0007212378023365446,
+      "activeDays": 1,
+      "peak30dCommits": 4,
+      "daysSinceLastCommit": 0,
+      "significant": false
+    },
+    {
       "org": "MrcSnm",
       "rawCommits": 4,
       "decayedAuc": 2.73,
-      "share": 0.0005108310537330251,
+      "share": 0.0004926199363423947,
       "activeDays": 1,
       "peak30dCommits": 4,
       "daysSinceLastCommit": 66,
@@ -5301,7 +5311,7 @@
       "org": "bp2008",
       "rawCommits": 6,
       "decayedAuc": 2.57,
-      "share": 0.0004808650217494421,
+      "share": 0.0004637221928314808,
       "activeDays": 3,
       "peak30dCommits": 6,
       "daysSinceLastCommit": 145,
@@ -5311,7 +5321,7 @@
       "org": "ThioJoe",
       "rawCommits": 4,
       "decayedAuc": 1.62,
-      "share": 0.00030199253686284737,
+      "share": 0.0002912265086433142,
       "activeDays": 1,
       "peak30dCommits": 4,
       "daysSinceLastCommit": 157,
@@ -5321,7 +5331,7 @@
       "org": "microsoft",
       "rawCommits": 3,
       "decayedAuc": 0.89,
-      "share": 0.00016684469923111068,
+      "share": 0.0001608966888634987,
       "activeDays": 3,
       "peak30dCommits": 2,
       "daysSinceLastCommit": 122,
@@ -5331,7 +5341,7 @@
       "org": "biomejs",
       "rawCommits": 2,
       "decayedAuc": 0.61,
-      "share": 0.00011483352893152376,
+      "share": 0.00011073971580001966,
       "activeDays": 2,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 134,
@@ -5341,7 +5351,7 @@
       "org": "n2ns",
       "rawCommits": 3,
       "decayedAuc": 0.6,
-      "share": 0.0001113016821884034,
+      "share": 0.00010733377932639968,
       "activeDays": 1,
       "peak30dCommits": 3,
       "daysSinceLastCommit": 280,
@@ -5351,7 +5361,7 @@
       "org": "stephane-archer",
       "rawCommits": 1,
       "decayedAuc": 0.38,
-      "share": 0.00007126074954160526,
+      "share": 0.00006872030517009937,
       "activeDays": 1,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 167,
@@ -5361,7 +5371,7 @@
       "org": "pnpm",
       "rawCommits": 2,
       "decayedAuc": 0.36,
-      "share": 0.0000676609885663051,
+      "share": 0.0000652488756053905,
       "activeDays": 2,
       "peak30dCommits": 2,
       "daysSinceLastCommit": 293,
@@ -5371,7 +5381,7 @@
       "org": "buggins",
       "rawCommits": 1,
       "decayedAuc": 0.21,
-      "share": 0.000039306674872906914,
+      "share": 0.000037905392658141716,
       "activeDays": 1,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 270,
@@ -5381,7 +5391,7 @@
       "org": "CyJay-Tech",
       "rawCommits": 1,
       "decayedAuc": 0.19,
-      "share": 0.00003625318275129959,
+      "share": 0.00003496075747283768,
       "activeDays": 1,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 284,
@@ -5391,7 +5401,7 @@
       "org": "asciidoctor",
       "rawCommits": 1,
       "decayedAuc": 0.15,
-      "share": 0.000027159200137787906,
+      "share": 0.00002619097516726101,
       "activeDays": 1,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 334,
@@ -16632,6 +16642,11 @@
         "count": 4
       },
       {
+        "repo": "dev-centr/view-check",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
         "repo": "antora-supplemental/facto-stack",
         "org": "antora-supplemental",
         "count": 2
@@ -16652,18 +16667,13 @@
         "count": 1
       },
       {
+        "repo": "dlang-supplemental/dubx",
+        "org": "dlang-supplemental",
+        "count": 1
+      },
+      {
         "repo": "dev-centr/envsafe",
         "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/themed-svg-studio",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "Desktop-Tooling/notorious",
-        "org": "Desktop-Tooling",
         "count": 1
       },
       {
@@ -16672,8 +16682,13 @@
         "count": 1
       },
       {
-        "repo": "dlang-supplemental/dubx",
-        "org": "dlang-supplemental",
+        "repo": "Desktop-Tooling/notorious",
+        "org": "Desktop-Tooling",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/themed-svg-studio",
+        "org": "dev-centr",
         "count": 1
       },
       {
@@ -16764,18 +16779,13 @@
         "count": 1
       },
       {
+        "repo": "dlang-supplemental/dubx",
+        "org": "dlang-supplemental",
+        "count": 1
+      },
+      {
         "repo": "dev-centr/envsafe",
         "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/themed-svg-studio",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "Desktop-Tooling/notorious",
-        "org": "Desktop-Tooling",
         "count": 1
       },
       {
@@ -16784,13 +16794,58 @@
         "count": 1
       },
       {
-        "repo": "dlang-supplemental/dubx",
+        "repo": "Desktop-Tooling/notorious",
+        "org": "Desktop-Tooling",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/themed-svg-studio",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/prohelp",
+        "org": "FreeCLI",
+        "count": 1
+      },
+      {
+        "repo": "antora-supplemental/valentus-theme",
+        "org": "antora-supplemental",
+        "count": 1
+      },
+      {
+        "repo": "dlang-supplemental/jxl-rs-d",
         "org": "dlang-supplemental",
         "count": 1
       },
       {
-        "repo": "dev-centr/agent-rules-manager",
-        "org": "dev-centr",
+        "repo": "dlang-supplemental/jxl-d",
+        "org": "dlang-supplemental",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/about",
+        "org": "FreeCLI",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/prohelp-cli",
+        "org": "FreeCLI",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/info",
+        "org": "FreeCLI",
+        "count": 1
+      },
+      {
+        "repo": "antora-supplemental/antora-search-chat",
+        "org": "antora-supplemental",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/terminal-gui-prompts",
+        "org": "FreeCLI",
         "count": 1
       },
       {
@@ -16804,53 +16859,13 @@
         "count": 1
       },
       {
-        "repo": "FreeCLI/terminal-gui-prompts",
-        "org": "FreeCLI",
-        "count": 1
-      },
-      {
-        "repo": "antora-supplemental/antora-search-chat",
-        "org": "antora-supplemental",
-        "count": 1
-      },
-      {
-        "repo": "FreeCLI/info",
-        "org": "FreeCLI",
-        "count": 1
-      },
-      {
-        "repo": "FreeCLI/prohelp-cli",
-        "org": "FreeCLI",
-        "count": 1
-      },
-      {
-        "repo": "FreeCLI/about",
-        "org": "FreeCLI",
-        "count": 1
-      },
-      {
-        "repo": "dlang-supplemental/jxl-d",
-        "org": "dlang-supplemental",
-        "count": 1
-      },
-      {
-        "repo": "dlang-supplemental/jxl-rs-d",
-        "org": "dlang-supplemental",
+        "repo": "dev-centr/agent-rules-manager",
+        "org": "dev-centr",
         "count": 1
       },
       {
         "repo": "dev-centr/agentic-email-integration",
         "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "antora-supplemental/valentus-theme",
-        "org": "antora-supplemental",
-        "count": 1
-      },
-      {
-        "repo": "FreeCLI/prohelp",
-        "org": "FreeCLI",
         "count": 1
       },
       {
@@ -17133,18 +17148,8 @@
         "count": 2
       },
       {
-        "repo": "dev-centr/themed-svg",
-        "org": "dev-centr",
-        "count": 2
-      },
-      {
-        "repo": "dev-centr/uniconfig",
-        "org": "dev-centr",
-        "count": 2
-      },
-      {
-        "repo": "dev-centr/mermaid-svg-css-vars",
-        "org": "dev-centr",
+        "repo": "HCI-Nerdz/theme-engine",
+        "org": "HCI-Nerdz",
         "count": 2
       },
       {
@@ -17153,13 +17158,23 @@
         "count": 2
       },
       {
-        "repo": "HCI-Nerdz/theme-engine",
-        "org": "HCI-Nerdz",
+        "repo": "FoodTruckNerdz/docs",
+        "org": "FoodTruckNerdz",
         "count": 2
       },
       {
-        "repo": "FoodTruckNerdz/docs",
-        "org": "FoodTruckNerdz",
+        "repo": "dev-centr/mermaid-svg-css-vars",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/themed-svg",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/uniconfig",
+        "org": "dev-centr",
         "count": 2
       },
       {
@@ -17464,8 +17479,8 @@
         "count": 1
       },
       {
-        "repo": "antora-supplemental/site-nav-tree",
-        "org": "antora-supplemental",
+        "repo": "Desktop-Tooling/docs",
+        "org": "Desktop-Tooling",
         "count": 1
       },
       {
@@ -17474,8 +17489,8 @@
         "count": 1
       },
       {
-        "repo": "Desktop-Tooling/docs",
-        "org": "Desktop-Tooling",
+        "repo": "antora-supplemental/site-nav-tree",
+        "org": "antora-supplemental",
         "count": 1
       },
       {
@@ -18005,6 +18020,11 @@
         "count": 2
       },
       {
+        "repo": "dev-centr/devcentr.org",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
         "repo": "FreeCLI/open-terminal",
         "org": "FreeCLI",
         "count": 2
@@ -18061,11 +18081,6 @@
       },
       {
         "repo": "dev-centr/general-knowledge",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/devcentr.org",
         "org": "dev-centr",
         "count": 1
       },
@@ -19603,6 +19618,11 @@
         "count": 4
       },
       {
+        "repo": "dev-centr/devcentr.org",
+        "org": "dev-centr",
+        "count": 3
+      },
+      {
         "repo": "dev-centr/agent-rules",
         "org": "dev-centr",
         "count": 3
@@ -20316,6 +20336,11 @@
         "count": 1
       },
       {
+        "repo": "dev-centr/font-browser",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
         "repo": "dev-centr/uniconfig",
         "org": "dev-centr",
         "count": 1
@@ -20348,12 +20373,12 @@
         "count": 5
       },
       {
-        "repo": "dev-centr/agent-rules",
+        "repo": "dev-centr/devcentr.org",
         "org": "dev-centr",
         "count": 4
       },
       {
-        "repo": "dev-centr/devcentr.org",
+        "repo": "dev-centr/agent-rules",
         "org": "dev-centr",
         "count": 4
       },
@@ -20443,12 +20468,12 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/uniconfig",
+        "repo": "dev-centr/font-browser",
         "org": "dev-centr",
         "count": 1
       },
       {
-        "repo": "dev-centr/font-browser",
+        "repo": "dev-centr/uniconfig",
         "org": "dev-centr",
         "count": 1
       },
@@ -20547,7 +20572,7 @@
       {
         "repo": "dev-centr/devcentr.org",
         "org": "dev-centr",
-        "count": 9
+        "count": 11
       },
       {
         "repo": "dev-centr/rundock",
@@ -20620,13 +20645,13 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/devcentr-ui",
+        "repo": "dev-centr/font-browser",
         "org": "dev-centr",
         "count": 1
       },
       {
-        "repo": "Desktop-Tooling/perfalyzer",
-        "org": "Desktop-Tooling",
+        "repo": "dev-centr/devcentr-ui",
+        "org": "dev-centr",
         "count": 1
       },
       {
@@ -20635,8 +20660,8 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/font-browser",
-        "org": "dev-centr",
+        "repo": "Desktop-Tooling/perfalyzer",
+        "org": "Desktop-Tooling",
         "count": 1
       },
       {
@@ -20665,11 +20690,21 @@
         "count": 1
       }
     ],
-    "2026-12-30": [
+    "2026-12-31": [
       {
-        "repo": "antora-supplemental/antora-wiki",
-        "org": "antora-supplemental",
-        "count": 9
+        "repo": "dev-centr/devcentr.org",
+        "org": "dev-centr",
+        "count": 10
+      },
+      {
+        "repo": "dev-centr/agent-rules",
+        "org": "dev-centr",
+        "count": 8
+      },
+      {
+        "repo": "dlang-supplemental/dui",
+        "org": "dlang-supplemental",
+        "count": 7
       },
       {
         "repo": "dev-centr/devhome",
@@ -20677,42 +20712,147 @@
         "count": 6
       },
       {
-        "repo": "dev-centr/harness",
-        "org": "dev-centr",
-        "count": 4
-      },
-      {
-        "repo": "dev-centr/packagehub",
-        "org": "dev-centr",
-        "count": 3
-      },
-      {
-        "repo": "dlang-supplemental/dui",
-        "org": "dlang-supplemental",
-        "count": 3
-      },
-      {
-        "repo": "dev-centr/rundock",
-        "org": "dev-centr",
-        "count": 2
-      },
-      {
-        "repo": "dev-centr/agent-rules",
-        "org": "dev-centr",
-        "count": 2
+        "repo": "AMDphreak/.issues",
+        "org": "AMDphreak",
+        "count": 6
       },
       {
         "repo": "dev-centr/docs",
         "org": "dev-centr",
-        "count": 2
+        "count": 5
       },
       {
-        "repo": "dev-centr/devcentr.org",
+        "repo": "dev-centr/app-essentials",
+        "org": "dev-centr",
+        "count": 5
+      },
+      {
+        "repo": "dev-centr/rundock",
+        "org": "dev-centr",
+        "count": 4
+      },
+      {
+        "repo": "dev-centr/agent-rules-manager",
+        "org": "dev-centr",
+        "count": 4
+      },
+      {
+        "repo": "dev-centr/configui-binders",
+        "org": "dev-centr",
+        "count": 4
+      },
+      {
+        "repo": "dev-centr/graphwiki",
+        "org": "dev-centr",
+        "count": 3
+      },
+      {
+        "repo": "dev-centr/devcentr-ui",
+        "org": "dev-centr",
+        "count": 3
+      },
+      {
+        "repo": "dlang-supplemental/numopt",
+        "org": "dlang-supplemental",
+        "count": 3
+      },
+      {
+        "repo": "NerdzIndustries/.github",
+        "org": "NerdzIndustries",
+        "count": 3
+      },
+      {
+        "repo": "dev-centr/profile-snapshot",
+        "org": "dev-centr",
+        "count": 3
+      },
+      {
+        "repo": "dev-centr/library-toolbox",
         "org": "dev-centr",
         "count": 2
       },
       {
-        "repo": "dev-centr/graphwiki",
+        "repo": "dev-centr/agent-chat-aggregator",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/repo-drive",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/pkgpublish",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/pathman",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dlang-supplemental/dui-material",
+        "org": "dlang-supplemental",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/issues-browser",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dlang-supplemental/dlang-perf-lab",
+        "org": "dlang-supplemental",
+        "count": 2
+      },
+      {
+        "repo": "antora-supplemental/facto-stack",
+        "org": "antora-supplemental",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/uniconfig",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "Desktop-Tooling/activity-map-shell",
+        "org": "Desktop-Tooling",
+        "count": 2
+      },
+      {
+        "repo": "Desktop-Tooling/docs",
+        "org": "Desktop-Tooling",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/web-desktop-kit",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "AMDphreak/AMDphreak",
+        "org": "AMDphreak",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/packagehub",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/mswiki",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/vibrato",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/gent-mail",
         "org": "dev-centr",
         "count": 1
       },
@@ -20722,12 +20862,219 @@
         "count": 1
       },
       {
+        "repo": "dev-centr/chat-atlas",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/general-knowledge",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/docs",
+        "org": "FreeCLI",
+        "count": 1
+      },
+      {
+        "repo": "dlang-supplemental/dui-designer",
+        "org": "dlang-supplemental",
+        "count": 1
+      },
+      {
+        "repo": "gelenmedya/rustyfiles",
+        "org": "gelenmedya",
+        "count": 1
+      },
+      {
+        "repo": "antora-supplemental/valentus-theme",
+        "org": "antora-supplemental",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/meditation",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/ibex-install-builder",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "Desktop-Tooling/mic-meter",
+        "org": "Desktop-Tooling",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/keyward",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "NerdzIndustries/agent-rules",
+        "org": "NerdzIndustries",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/switchyard",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dlang-supplemental/app-essentials",
+        "org": "dlang-supplemental",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/homebrew-tap",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/agentic-email-integration",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "RepoLab-dev/docs",
+        "org": "RepoLab-dev",
+        "count": 1
+      },
+      {
+        "repo": "HCI-Nerdz/docs",
+        "org": "HCI-Nerdz",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/scriptbook",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/toolchain-framework",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/libequivalence",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/fixnow-dev",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "Desktop-Tooling/.github",
+        "org": "Desktop-Tooling",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/equivalence-rules-filesystem",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/equivalence-rules-code",
+        "org": "dev-centr",
+        "count": 1
+      }
+    ],
+    "2026-12-30": [
+      {
+        "repo": "antora-supplemental/antora-wiki",
+        "org": "antora-supplemental",
+        "count": 10
+      },
+      {
+        "repo": "dev-centr/devhome",
+        "org": "dev-centr",
+        "count": 8
+      },
+      {
+        "repo": "dev-centr/vibrato",
+        "org": "dev-centr",
+        "count": 5
+      },
+      {
+        "repo": "dev-centr/harness",
+        "org": "dev-centr",
+        "count": 5
+      },
+      {
+        "repo": "dlang-supplemental/dui",
+        "org": "dlang-supplemental",
+        "count": 4
+      },
+      {
+        "repo": "dev-centr/devcentr.org",
+        "org": "dev-centr",
+        "count": 4
+      },
+      {
+        "repo": "dev-centr/packagehub",
+        "org": "dev-centr",
+        "count": 3
+      },
+      {
+        "repo": "dev-centr/graphwiki",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/agent-rules",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/rundock",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/docs",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/chat-atlas",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/trace-search",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/vgraph",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/engram-logic",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
         "repo": "AMDphreak/.issues",
         "org": "AMDphreak",
         "count": 1
       },
       {
-        "repo": "dev-centr/vibrato",
+        "repo": "dev-centr/library-toolbox",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/agent-chat-aggregator",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/agent-rules-manager",
         "org": "dev-centr",
         "count": 1
       },
@@ -20737,8 +21084,23 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/chat-atlas",
+        "repo": "HCI-Nerdz/cult-ui-solid",
+        "org": "HCI-Nerdz",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/app-essentials",
         "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/general-knowledge",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dlang-supplemental/numopt",
+        "org": "dlang-supplemental",
         "count": 1
       },
       {
@@ -20747,33 +21109,13 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/engram-logic",
-        "org": "dev-centr",
+        "repo": "dlang-supplemental/dlang-perf-lab",
+        "org": "dlang-supplemental",
         "count": 1
       },
       {
-        "repo": "dev-centr/vgraph",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/trace-search",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/git-gud",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/.github",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "AMDphreak/amdphreak.github.io",
-        "org": "AMDphreak",
+        "repo": "dlang-supplemental/dub-publish",
+        "org": "dlang-supplemental",
         "count": 1
       }
     ],
@@ -20781,7 +21123,7 @@
       {
         "repo": "dev-centr/graphwiki",
         "org": "dev-centr",
-        "count": 39
+        "count": 78
       },
       {
         "repo": "dev-centr/mswiki",
@@ -20819,13 +21161,13 @@
         "count": 2
       },
       {
-        "repo": "dev-centr/harness",
-        "org": "dev-centr",
+        "repo": "AMDphreak/.issues",
+        "org": "AMDphreak",
         "count": 2
       },
       {
-        "repo": "AMDphreak/.issues",
-        "org": "AMDphreak",
+        "repo": "dev-centr/harness",
+        "org": "dev-centr",
         "count": 2
       },
       {
@@ -20839,8 +21181,18 @@
         "count": 1
       },
       {
+        "repo": "dev-centr/devcentr.org",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
         "repo": "FreeCLI/plush",
         "org": "FreeCLI",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/vibrato",
+        "org": "dev-centr",
         "count": 1
       },
       {
@@ -20849,17 +21201,7 @@
         "count": 1
       },
       {
-        "repo": "FreeCLI/shell-architecture",
-        "org": "FreeCLI",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/gent-mail",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/devcentr.org",
+        "repo": "dev-centr/library-toolbox",
         "org": "dev-centr",
         "count": 1
       },
@@ -20869,7 +21211,17 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/library-toolbox",
+        "repo": "dev-centr/gent-mail",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/shell-architecture",
+        "org": "FreeCLI",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/agent-rules-manager",
         "org": "dev-centr",
         "count": 1
       },
@@ -20879,12 +21231,12 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/vibrato",
+        "repo": "dev-centr/chat-atlas",
         "org": "dev-centr",
         "count": 1
       },
       {
-        "repo": "dev-centr/agent-rules-manager",
+        "repo": "dev-centr/pathman",
         "org": "dev-centr",
         "count": 1
       },
@@ -20894,12 +21246,7 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/chat-atlas",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/pathman",
+        "repo": "dev-centr/issues-browser",
         "org": "dev-centr",
         "count": 1
       },
@@ -20914,13 +21261,8 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/interagent-coordinator",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/platonic-protocol",
-        "org": "dev-centr",
+        "repo": "antora-supplemental/facto-stack",
+        "org": "antora-supplemental",
         "count": 1
       },
       {
@@ -20934,28 +21276,13 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/dropin",
+        "repo": "dev-centr/platonic-protocol",
         "org": "dev-centr",
         "count": 1
       },
       {
-        "repo": "FreeCLI/install",
-        "org": "FreeCLI",
-        "count": 1
-      },
-      {
-        "repo": "FreeCLI/name",
-        "org": "FreeCLI",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/plan-stack",
+        "repo": "dev-centr/interagent-coordinator",
         "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "antora-supplemental/facto-stack",
-        "org": "antora-supplemental",
         "count": 1
       },
       {
@@ -20964,8 +21291,18 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/issues-browser",
+        "repo": "dev-centr/plan-stack",
         "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/name",
+        "org": "FreeCLI",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/install",
+        "org": "FreeCLI",
         "count": 1
       }
     ],
@@ -20996,7 +21333,7 @@
         "count": 5
       },
       {
-        "repo": "dev-centr/gent-mail",
+        "repo": "dev-centr/library-toolbox",
         "org": "dev-centr",
         "count": 5
       },
@@ -21006,7 +21343,7 @@
         "count": 5
       },
       {
-        "repo": "dev-centr/library-toolbox",
+        "repo": "dev-centr/gent-mail",
         "org": "dev-centr",
         "count": 5
       },
@@ -21026,22 +21363,22 @@
         "count": 4
       },
       {
-        "repo": "dev-centr/rundock",
-        "org": "dev-centr",
-        "count": 3
-      },
-      {
         "repo": "dev-centr/devcentr.org",
         "org": "dev-centr",
         "count": 3
       },
       {
-        "repo": "dev-centr/repo-drive",
+        "repo": "dev-centr/rundock",
         "org": "dev-centr",
         "count": 3
       },
       {
         "repo": "dev-centr/agent-rules-manager",
+        "org": "dev-centr",
+        "count": 3
+      },
+      {
+        "repo": "dev-centr/repo-drive",
         "org": "dev-centr",
         "count": 3
       },
@@ -21056,11 +21393,6 @@
         "count": 3
       },
       {
-        "repo": "Desktop-Tooling/perfalyzer",
-        "org": "Desktop-Tooling",
-        "count": 3
-      },
-      {
         "repo": "dlang-supplemental/dui-material",
         "org": "dlang-supplemental",
         "count": 3
@@ -21071,14 +21403,9 @@
         "count": 3
       },
       {
-        "repo": "FreeCLI/prohelp",
-        "org": "FreeCLI",
-        "count": 2
-      },
-      {
-        "repo": "FreeCLI/freecli.org",
-        "org": "FreeCLI",
-        "count": 2
+        "repo": "Desktop-Tooling/perfalyzer",
+        "org": "Desktop-Tooling",
+        "count": 3
       },
       {
         "repo": "AMDphreak/.issues",
@@ -21091,13 +21418,28 @@
         "count": 2
       },
       {
-        "repo": "FreeCLI/reload",
+        "repo": "FreeCLI/prohelp",
+        "org": "FreeCLI",
+        "count": 2
+      },
+      {
+        "repo": "FreeCLI/freecli.org",
         "org": "FreeCLI",
         "count": 2
       },
       {
         "repo": "dev-centr/chat-atlas",
         "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "dev-centr/general-knowledge",
+        "org": "dev-centr",
+        "count": 2
+      },
+      {
+        "repo": "FreeCLI/reload",
+        "org": "FreeCLI",
         "count": 2
       },
       {
@@ -21108,11 +21450,6 @@
       {
         "repo": "dlang-supplemental/dew",
         "org": "dlang-supplemental",
-        "count": 2
-      },
-      {
-        "repo": "dev-centr/general-knowledge",
-        "org": "dev-centr",
         "count": 2
       },
       {
@@ -21141,6 +21478,11 @@
         "count": 1
       },
       {
+        "repo": "dev-centr/configui-binders",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
         "repo": "FreeCLI/docs",
         "org": "FreeCLI",
         "count": 1
@@ -21151,13 +21493,13 @@
         "count": 1
       },
       {
-        "repo": "dev-centr/interagent-coordinator",
+        "repo": "dev-centr/uniconfig",
         "org": "dev-centr",
         "count": 1
       },
       {
-        "repo": "dev-centr/platonic-protocol",
-        "org": "dev-centr",
+        "repo": "dlang-supplemental/dub-publish",
+        "org": "dlang-supplemental",
         "count": 1
       },
       {
@@ -21167,6 +21509,16 @@
       },
       {
         "repo": "dev-centr/cursor-session-sync",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/platonic-protocol",
+        "org": "dev-centr",
+        "count": 1
+      },
+      {
+        "repo": "dev-centr/interagent-coordinator",
         "org": "dev-centr",
         "count": 1
       },
@@ -21181,33 +21533,8 @@
         "count": 1
       },
       {
-        "repo": "FreeCLI/freecli.github.io",
-        "org": "FreeCLI",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/configui-binders",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "dev-centr/uniconfig",
-        "org": "dev-centr",
-        "count": 1
-      },
-      {
-        "repo": "nonprofit-resources/website",
-        "org": "nonprofit-resources",
-        "count": 1
-      },
-      {
         "repo": "Desktop-Tooling/multimux",
         "org": "Desktop-Tooling",
-        "count": 1
-      },
-      {
-        "repo": "dlang-supplemental/dubx",
-        "org": "dlang-supplemental",
         "count": 1
       },
       {
@@ -21226,27 +21553,27 @@
         "count": 1
       },
       {
-        "repo": "dlang-supplemental/dub-publish",
+        "repo": "dlang-supplemental/dubx",
         "org": "dlang-supplemental",
         "count": 1
       },
       {
-        "repo": "Desktop-Tooling/retrace",
+        "repo": "nonprofit-resources/website",
+        "org": "nonprofit-resources",
+        "count": 1
+      },
+      {
+        "repo": "FreeCLI/freecli.github.io",
+        "org": "FreeCLI",
+        "count": 1
+      },
+      {
+        "repo": "Desktop-Tooling/audio-device-duplicator",
         "org": "Desktop-Tooling",
         "count": 1
       },
       {
-        "repo": "Desktop-Tooling/storage-migrator",
-        "org": "Desktop-Tooling",
-        "count": 1
-      },
-      {
-        "repo": "Desktop-Tooling/vhd-unlock",
-        "org": "Desktop-Tooling",
-        "count": 1
-      },
-      {
-        "repo": "Desktop-Tooling/sound-recorder",
+        "repo": "Desktop-Tooling/secure-voice-changer",
         "org": "Desktop-Tooling",
         "count": 1
       },
@@ -21256,12 +21583,22 @@
         "count": 1
       },
       {
-        "repo": "Desktop-Tooling/secure-voice-changer",
+        "repo": "Desktop-Tooling/sound-recorder",
         "org": "Desktop-Tooling",
         "count": 1
       },
       {
-        "repo": "Desktop-Tooling/audio-device-duplicator",
+        "repo": "Desktop-Tooling/vhd-unlock",
+        "org": "Desktop-Tooling",
+        "count": 1
+      },
+      {
+        "repo": "Desktop-Tooling/storage-migrator",
+        "org": "Desktop-Tooling",
+        "count": 1
+      },
+      {
+        "repo": "Desktop-Tooling/retrace",
         "org": "Desktop-Tooling",
         "count": 1
       }
