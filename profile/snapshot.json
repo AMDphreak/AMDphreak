@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "0.1.0",
-  "generatedAt": "2026-12-31T14:35:51.563Z",
+  "generatedAt": "2026-12-31T16:30:02.585Z",
   "user": {
     "login": "AMDphreak",
     "name": "Ryan Johnson",
@@ -61,15 +61,15 @@
   "archetype": {
     "title": "Ecosystem Architect",
     "subtitle": "Systems Refiner",
-    "summary": "66% creation & craft work across D and TypeScript, 676 shipped releases across 28 orgs · 51/53 active weeks."
+    "summary": "65% creation & craft work across D and TypeScript, 678 shipped releases across 28 orgs · 51/53 active weeks."
   },
   "kpis": {
-    "totalContributions": 11405,
-    "totalCommits": 9514,
-    "totalPRs": 263,
+    "totalContributions": 11424,
+    "totalCommits": 9531,
+    "totalPRs": 264,
     "totalIssues": 181,
     "totalReviews": 0,
-    "totalReleases": 676,
+    "totalReleases": 678,
     "totalStars": 40,
     "personalStars": 5,
     "orgStars": 35,
@@ -82,18 +82,18 @@
     {
       "axis": "Work Shape",
       "metricLabel": "Commits · PRs · Reviews · Issues",
-      "rawValue": "9,514 · 263 · 0 · 181",
+      "rawValue": "9,531 · 264 · 0 · 181",
       "barSegments": [
         {
           "label": "Commits",
-          "value": 9514,
-          "share": 0.9554127334806186,
+          "value": 9531,
+          "share": 0.9553929430633521,
           "colorRole": "accent"
         },
         {
           "label": "PRs",
-          "value": 263,
-          "share": 0.026410925888732676,
+          "value": 264,
+          "share": 0.026463512429831595,
           "colorRole": "blue"
         },
         {
@@ -105,7 +105,7 @@
         {
           "label": "Issues",
           "value": 181,
-          "share": 0.018176340630648723,
+          "share": 0.01814354450681636,
           "colorRole": "amber"
         }
       ],
@@ -114,35 +114,35 @@
     },
     {
       "axis": "Change Intent",
-      "metricLabel": "New · Craft · Fixes (n=311)",
-      "rawValue": "26% · 40% · 34%",
+      "metricLabel": "New · Craft · Fixes (n=310)",
+      "rawValue": "25% · 40% · 35%",
       "barSegments": [
         {
           "label": "New Capabilities",
-          "value": 80,
-          "share": 0.2572347266881029,
+          "value": 77,
+          "share": 0.24838709677419354,
           "colorRole": "teal"
         },
         {
           "label": "Craft & Docs",
           "value": 125,
-          "share": 0.40192926045016075,
+          "share": 0.4032258064516129,
           "colorRole": "violet"
         },
         {
           "label": "Fixes & Maint.",
-          "value": 106,
-          "share": 0.3408360128617363,
+          "value": 108,
+          "share": 0.34838709677419355,
           "colorRole": "amber"
         }
       ],
       "contributorType": "Balanced Feature Builder",
-      "interpretation": "26% new · 40% craft · 34% fixes (n=311)."
+      "interpretation": "25% new · 40% craft · 35% fixes (n=310)."
     },
     {
       "axis": "Follow-Through",
       "metricLabel": "Releases · Graduated · Docs/CI",
-      "rawValue": "676 · 226 · 98%",
+      "rawValue": "678 · 226 · 98%",
       "barSegments": [
         {
           "label": "Graduated",
@@ -158,7 +158,7 @@
         }
       ],
       "contributorType": "Production Shipper",
-      "interpretation": "676 releases shipped; 98% of active repos have docs/CI."
+      "interpretation": "678 releases shipped; 98% of active repos have docs/CI."
     },
     {
       "axis": "Stack & Leverage",
@@ -167,26 +167,26 @@
       "barSegments": [
         {
           "label": "Systems",
-          "value": 16781274,
-          "share": 0.49021729963531246,
+          "value": 16898292,
+          "share": 0.49169923436436985,
           "colorRole": "accent"
         },
         {
           "label": "Web / UI",
-          "value": 16029895,
-          "share": 0.46826789434089433,
+          "value": 16044611,
+          "share": 0.4668591917084961,
           "colorRole": "blue"
         },
         {
           "label": "Tooling",
-          "value": 779245,
-          "share": 0.02276343140898117,
+          "value": 778834,
+          "share": 0.02266217683402202,
           "colorRole": "violet"
         },
         {
           "label": "Other",
           "value": 331298,
-          "share": 0.00967793094461003,
+          "share": 0.0096399667461331,
           "colorRole": "teal"
         }
       ],
@@ -220,54 +220,54 @@
       {
         "name": "D",
         "color": "#ba595e",
-        "effectiveBytes": 15604043,
-        "rawBytes": 16800624,
-        "share": 0.4558278367183936,
+        "effectiveBytes": 15683796,
+        "rawBytes": 16886018,
+        "share": 0.45636033189999564,
         "layer": "Systems",
         "repoCount": 132
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "effectiveBytes": 7951851,
-        "rawBytes": 8284804,
-        "share": 0.23229076896207648,
+        "effectiveBytes": 7964353,
+        "rawBytes": 8297112,
+        "share": 0.2317433221404415,
         "layer": "Web / UI",
         "repoCount": 64
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "effectiveBytes": 4417849,
-        "rawBytes": 4450987,
-        "share": 0.12905490753360258,
+        "effectiveBytes": 4418015,
+        "rawBytes": 4451001,
+        "share": 0.12855351112001165,
         "layer": "Web / UI",
         "repoCount": 135
       },
       {
         "name": "CSS",
         "color": "#663399",
-        "effectiveBytes": 1634119,
+        "effectiveBytes": 1633906,
         "rawBytes": 1674807,
-        "share": 0.04773614727437961,
+        "share": 0.04754269383923987,
         "layer": "Web / UI",
         "repoCount": 88
       },
       {
         "name": "Dart",
         "color": "#00B4AB",
-        "effectiveBytes": 1272533,
+        "effectiveBytes": 1274794,
         "rawBytes": 1277202,
-        "share": 0.037173448801684696,
+        "share": 0.03709341768998169,
         "layer": "Web / UI",
         "repoCount": 5
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "effectiveBytes": 790455,
-        "rawBytes": 867566,
-        "share": 0.023090889301744133,
+        "effectiveBytes": 826117,
+        "rawBytes": 894927,
+        "share": 0.024037998408658973,
         "layer": "Systems",
         "repoCount": 18
       },
@@ -276,25 +276,25 @@
         "color": "#ff5a03",
         "effectiveBytes": 644178,
         "rawBytes": 644178,
-        "share": 0.018817832284037335,
+        "share": 0.01874401390258576,
         "layer": "Web / UI",
         "repoCount": 7
       },
       {
         "name": "PowerShell",
         "color": "#012456",
-        "effectiveBytes": 485732,
+        "effectiveBytes": 485392,
         "rawBytes": 495764,
-        "share": 0.01418927371975699,
+        "share": 0.014123739425020843,
         "layer": "Tooling",
         "repoCount": 58
       },
       {
         "name": "Python",
         "color": "#3572A5",
-        "effectiveBytes": 205169,
+        "effectiveBytes": 206885,
         "rawBytes": 242245,
-        "share": 0.005993439995521394,
+        "share": 0.006019838798438033,
         "layer": "Data / Science",
         "repoCount": 17
       },
@@ -303,7 +303,7 @@
         "color": "#89e051",
         "effectiveBytes": 164434,
         "rawBytes": 171151,
-        "share": 0.004803475703770137,
+        "share": 0.004784632683147881,
         "layer": "Tooling",
         "repoCount": 30
       },
@@ -312,7 +312,7 @@
         "color": "#555555",
         "effectiveBytes": 156761,
         "rawBytes": 156761,
-        "share": 0.00457932777381093,
+        "share": 0.004561364038174614,
         "layer": "Systems",
         "repoCount": 10
       },
@@ -321,7 +321,7 @@
         "color": "#f34b7d",
         "effectiveBytes": 141548,
         "rawBytes": 154468,
-        "share": 0.004134912680556513,
+        "share": 0.004118692291464131,
         "layer": "Systems",
         "repoCount": 9
       },
@@ -330,7 +330,7 @@
         "color": "#f7931e",
         "effectiveBytes": 128594,
         "rawBytes": 128677,
-        "share": 0.003756510485685094,
+        "share": 0.0037417744884791684,
         "layer": "Other",
         "repoCount": 23
       },
@@ -339,16 +339,16 @@
         "color": "#A97BFF",
         "effectiveBytes": 97450,
         "rawBytes": 110193,
-        "share": 0.002846732442577161,
+        "share": 0.0028355653124760498,
         "layer": "Web / UI",
         "repoCount": 4
       },
       {
         "name": "C#",
         "color": "#7355dd",
-        "effectiveBytes": 77842,
+        "effectiveBytes": 79617,
         "rawBytes": 81508,
-        "share": 0.002273933818520751,
+        "share": 0.002316675323514427,
         "layer": "JVM / Managed",
         "repoCount": 5
       },
@@ -357,7 +357,7 @@
         "color": "#DA3434",
         "effectiveBytes": 73294,
         "rawBytes": 73294,
-        "share": 0.002141076223382718,
+        "share": 0.0021326772335846936,
         "layer": "Tooling",
         "repoCount": 5
       },
@@ -366,7 +366,7 @@
         "color": "#185619",
         "effectiveBytes": 70738,
         "rawBytes": 602528,
-        "share": 0.0020664022198729967,
+        "share": 0.00205829616041851,
         "layer": "Other",
         "repoCount": 1
       },
@@ -375,16 +375,16 @@
         "color": "#fcb32c",
         "effectiveBytes": 54068,
         "rawBytes": 54068,
-        "share": 0.0015794431910641634,
+        "share": 0.0015732473690268946,
         "layer": "Other",
         "repoCount": 2
       },
       {
         "name": "Go",
         "color": "#00ADD8",
-        "effectiveBytes": 52012,
+        "effectiveBytes": 53615,
         "rawBytes": 55321,
-        "share": 0.0015193969779316403,
+        "share": 0.001560061035516705,
         "layer": "Systems",
         "repoCount": 3
       },
@@ -393,7 +393,7 @@
         "color": "#aace60",
         "effectiveBytes": 36455,
         "rawBytes": 36455,
-        "share": 0.0010649293765303707,
+        "share": 0.001060751883514749,
         "layer": "Systems",
         "repoCount": 1
       },
@@ -402,7 +402,7 @@
         "color": "#701516",
         "effectiveBytes": 24892,
         "rawBytes": 25456,
-        "share": 0.0007271516750509049,
+        "share": 0.0007242992126146448,
         "layer": "Tooling",
         "repoCount": 12
       },
@@ -411,7 +411,7 @@
         "color": "#8b949e",
         "effectiveBytes": 24784,
         "rawBytes": 24784,
-        "share": 0.0007239942303642492,
+        "share": 0.0007211541539165968,
         "layer": "Other",
         "repoCount": 4
       },
@@ -420,7 +420,7 @@
         "color": "#264b99",
         "effectiveBytes": 24777,
         "rawBytes": 24777,
-        "share": 0.0007237897452281716,
+        "share": 0.0007209504709325177,
         "layer": "Other",
         "repoCount": 11
       },
@@ -429,7 +429,7 @@
         "color": "#b07219",
         "effectiveBytes": 23850,
         "rawBytes": 23850,
-        "share": 0.0006967100707790246,
+        "share": 0.0006939770243266153,
         "layer": "JVM / Managed",
         "repoCount": 1
       },
@@ -438,7 +438,7 @@
         "color": "#4E9906",
         "effectiveBytes": 16422,
         "rawBytes": 16422,
-        "share": 0.0004797221292382868,
+        "share": 0.0004778402806495462,
         "layer": "Tooling",
         "repoCount": 5
       },
@@ -447,7 +447,7 @@
         "color": "#438eff",
         "effectiveBytes": 16247,
         "rawBytes": 16247,
-        "share": 0.0004746100008363443,
+        "share": 0.0004727482060475689,
         "layer": "Other",
         "repoCount": 1
       },
@@ -456,7 +456,7 @@
         "color": "#ff3e00",
         "effectiveBytes": 11915,
         "rawBytes": 11915,
-        "share": 0.00034806291376654415,
+        "share": 0.00034669753647176613,
         "layer": "Web / UI",
         "repoCount": 1
       },
@@ -465,7 +465,7 @@
         "color": "#ff3670",
         "effectiveBytes": 9892,
         "rawBytes": 9892,
-        "share": 0.00028896670944008853,
+        "share": 0.000287833154072909,
         "layer": "Other",
         "repoCount": 7
       },
@@ -474,7 +474,7 @@
         "color": "#427819",
         "effectiveBytes": 5357,
         "rawBytes": 5357,
-        "share": 0.00015648955342403498,
+        "share": 0.0001558756779588125,
         "layer": "Tooling",
         "repoCount": 3
       },
@@ -483,16 +483,16 @@
         "color": "#C1F12E",
         "effectiveBytes": 4929,
         "rawBytes": 4975,
-        "share": 0.00014398711591647977,
+        "share": 0.00014342228487290357,
         "layer": "Tooling",
         "repoCount": 5
       },
       {
         "name": "Dockerfile",
         "color": "#384d54",
-        "effectiveBytes": 2529,
+        "effectiveBytes": 2458,
         "rawBytes": 2936,
-        "share": 0.0000738763619255057,
+        "share": 0.00007151362401112652,
         "layer": "Tooling",
         "repoCount": 3
       },
@@ -501,7 +501,7 @@
         "color": "#5e5086",
         "effectiveBytes": 2274,
         "rawBytes": 2274,
-        "share": 0.00006642845706295605,
+        "share": 0.00006616787225655024,
         "layer": "Data / Science",
         "repoCount": 1
       },
@@ -510,7 +510,7 @@
         "color": "#7e7eff",
         "effectiveBytes": 1656,
         "rawBytes": 1656,
-        "share": 0.00004837534076352472,
+        "share": 0.00004818557451928197,
         "layer": "Tooling",
         "repoCount": 1
       },
@@ -519,7 +519,7 @@
         "color": "#ef7a08",
         "effectiveBytes": 1470,
         "rawBytes": 1470,
-        "share": 0.000042941878576317236,
+        "share": 0.000042773426656608994,
         "layer": "Data / Science",
         "repoCount": 1
       },
@@ -528,7 +528,7 @@
         "color": "#ecdebe",
         "effectiveBytes": 1386,
         "rawBytes": 1386,
-        "share": 0.000040488056943384825,
+        "share": 0.00004032923084765991,
         "layer": "Other",
         "repoCount": 1
       },
@@ -537,7 +537,7 @@
         "color": "#007800",
         "effectiveBytes": 771,
         "rawBytes": 771,
-        "share": 0.000022522577130843938,
+        "share": 0.000022434225817854107,
         "layer": "Other",
         "repoCount": 1
       },
@@ -546,7 +546,7 @@
         "color": "#844FBA",
         "effectiveBytes": 41,
         "rawBytes": 41,
-        "share": 0.0000011976986541693924,
+        "share": 0.000001193000335320387,
         "layer": "Other",
         "repoCount": 1
       }
@@ -555,27 +555,27 @@
       {
         "name": "D",
         "color": "#ba595e",
-        "effectiveBytes": 16856353,
-        "rawBytes": 16856353,
-        "share": 0.45814130020093813,
+        "effectiveBytes": 16941747,
+        "rawBytes": 16941747,
+        "share": 0.45890220458914477,
         "layer": "Systems",
         "repoCount": 135
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "effectiveBytes": 8284804,
-        "rawBytes": 8284804,
-        "share": 0.22517390781208327,
+        "effectiveBytes": 8297112,
+        "rawBytes": 8297112,
+        "share": 0.22474441322509703,
         "layer": "Web / UI",
         "repoCount": 64
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "effectiveBytes": 4474598,
-        "rawBytes": 4474598,
-        "share": 0.12161575790424639,
+        "effectiveBytes": 4474612,
+        "rawBytes": 4474612,
+        "share": 0.12120410672412013,
         "layer": "Web / UI",
         "repoCount": 140
       },
@@ -584,7 +584,7 @@
         "color": "#663399",
         "effectiveBytes": 1679663,
         "rawBytes": 1679663,
-        "share": 0.04565180799900242,
+        "share": 0.04549714109570971,
         "layer": "Web / UI",
         "repoCount": 90
       },
@@ -593,16 +593,16 @@
         "color": "#00B4AB",
         "effectiveBytes": 1284293,
         "rawBytes": 1284293,
-        "share": 0.03490598855274112,
+        "share": 0.0347877281509638,
         "layer": "Web / UI",
         "repoCount": 6
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "effectiveBytes": 867566,
-        "rawBytes": 867566,
-        "share": 0.023579704058768056,
+        "effectiveBytes": 894927,
+        "rawBytes": 894927,
+        "share": 0.024240945945323677,
         "layer": "Systems",
         "repoCount": 18
       },
@@ -611,7 +611,7 @@
         "color": "#ff5a03",
         "effectiveBytes": 644178,
         "rawBytes": 644178,
-        "share": 0.01750820871399881,
+        "share": 0.017448891448315577,
         "layer": "Web / UI",
         "repoCount": 7
       },
@@ -620,7 +620,7 @@
         "color": "#185619",
         "effectiveBytes": 602528,
         "rawBytes": 602528,
-        "share": 0.016376197231243964,
+        "share": 0.01632071518519833,
         "layer": "Other",
         "repoCount": 1
       },
@@ -629,7 +629,7 @@
         "color": "#012456",
         "effectiveBytes": 495764,
         "rawBytes": 495764,
-        "share": 0.013474442754777258,
+        "share": 0.013428791762498445,
         "layer": "Tooling",
         "repoCount": 58
       },
@@ -638,7 +638,7 @@
         "color": "#3572A5",
         "effectiveBytes": 242245,
         "rawBytes": 242245,
-        "share": 0.006584012524368484,
+        "share": 0.006561706095050137,
         "layer": "Data / Science",
         "repoCount": 17
       },
@@ -647,7 +647,7 @@
         "color": "#b07219",
         "effectiveBytes": 188666,
         "rawBytes": 188666,
-        "share": 0.0051277809941278635,
+        "share": 0.005110408231867445,
         "layer": "JVM / Managed",
         "repoCount": 6
       },
@@ -656,7 +656,7 @@
         "color": "#89e051",
         "effectiveBytes": 171151,
         "rawBytes": 171151,
-        "share": 0.004651738230131439,
+        "share": 0.0046359782859251,
         "layer": "Tooling",
         "repoCount": 30
       },
@@ -665,7 +665,7 @@
         "color": "#555555",
         "effectiveBytes": 156761,
         "rawBytes": 156761,
-        "share": 0.004260630301275683,
+        "share": 0.004246195418547976,
         "layer": "Systems",
         "repoCount": 10
       },
@@ -674,7 +674,7 @@
         "color": "#f34b7d",
         "effectiveBytes": 154468,
         "rawBytes": 154468,
-        "share": 0.004198308516642865,
+        "share": 0.004184084778179961,
         "layer": "Systems",
         "repoCount": 9
       },
@@ -683,7 +683,7 @@
         "color": "#f7931e",
         "effectiveBytes": 128677,
         "rawBytes": 128677,
-        "share": 0.0034973311300467024,
+        "share": 0.0034854822811317735,
         "layer": "Other",
         "repoCount": 23
       },
@@ -692,7 +692,7 @@
         "color": "#A97BFF",
         "effectiveBytes": 110193,
         "rawBytes": 110193,
-        "share": 0.002994951772369858,
+        "share": 0.002984804969067926,
         "layer": "Web / UI",
         "repoCount": 4
       },
@@ -701,7 +701,7 @@
         "color": "#7355dd",
         "effectiveBytes": 81508,
         "rawBytes": 81508,
-        "share": 0.0022153179336466236,
+        "share": 0.0022078125055020603,
         "layer": "JVM / Managed",
         "repoCount": 5
       },
@@ -710,7 +710,7 @@
         "color": "#DA3434",
         "effectiveBytes": 73294,
         "rawBytes": 73294,
-        "share": 0.0019920684181760763,
+        "share": 0.001985319352434951,
         "layer": "Tooling",
         "repoCount": 5
       },
@@ -719,7 +719,7 @@
         "color": "#00ADD8",
         "effectiveBytes": 55321,
         "rawBytes": 55321,
-        "share": 0.0015035776047414347,
+        "share": 0.0014984835306580883,
         "layer": "Systems",
         "repoCount": 3
       },
@@ -728,7 +728,7 @@
         "color": "#fcb32c",
         "effectiveBytes": 54068,
         "rawBytes": 54068,
-        "share": 0.001469522133243432,
+        "share": 0.001464543438036578,
         "layer": "Other",
         "repoCount": 2
       },
@@ -737,7 +737,7 @@
         "color": "#aace60",
         "effectiveBytes": 36455,
         "rawBytes": 36455,
-        "share": 0.0009908158128169955,
+        "share": 0.0009874589597104284,
         "layer": "Systems",
         "repoCount": 1
       },
@@ -746,7 +746,7 @@
         "color": "#701516",
         "effectiveBytes": 25456,
         "rawBytes": 25456,
-        "share": 0.0006918723722690835,
+        "share": 0.0006895283302259955,
         "layer": "Tooling",
         "repoCount": 12
       },
@@ -755,7 +755,7 @@
         "color": "#8b949e",
         "effectiveBytes": 24784,
         "rawBytes": 24784,
-        "share": 0.0006736079853204339,
+        "share": 0.0006713258224513306,
         "layer": "Other",
         "repoCount": 4
       },
@@ -764,7 +764,7 @@
         "color": "#264b99",
         "effectiveBytes": 24777,
         "rawBytes": 24777,
-        "share": 0.0006734177312897187,
+        "share": 0.0006711362129953446,
         "layer": "Other",
         "repoCount": 11
       },
@@ -773,7 +773,7 @@
         "color": "#4E9906",
         "effectiveBytes": 16422,
         "rawBytes": 16422,
-        "share": 0.00044633595605762447,
+        "share": 0.00044482378374337283,
         "layer": "Tooling",
         "repoCount": 5
       },
@@ -782,7 +782,7 @@
         "color": "#438eff",
         "effectiveBytes": 16247,
         "rawBytes": 16247,
-        "share": 0.000441579605289747,
+        "share": 0.0004400835473437205,
         "layer": "Other",
         "repoCount": 1
       },
@@ -791,7 +791,7 @@
         "color": "#ff3e00",
         "effectiveBytes": 11915,
         "rawBytes": 11915,
-        "share": 0.0003238395394243451,
+        "share": 0.00032274238115347016,
         "layer": "Web / UI",
         "repoCount": 1
       },
@@ -800,7 +800,7 @@
         "color": "#ff3670",
         "effectiveBytes": 9892,
         "rawBytes": 9892,
-        "share": 0.00026885612454768124,
+        "share": 0.00026794524837348943,
         "layer": "Other",
         "repoCount": 7
       },
@@ -809,7 +809,7 @@
         "color": "#427819",
         "effectiveBytes": 5357,
         "rawBytes": 5357,
-        "share": 0.0001455986917915415,
+        "share": 0.00014510540795964244,
         "layer": "Tooling",
         "repoCount": 3
       },
@@ -818,7 +818,7 @@
         "color": "#C1F12E",
         "effectiveBytes": 4975,
         "rawBytes": 4975,
-        "share": 0.00013521625754394604,
+        "share": 0.00013475814907582998,
         "layer": "Tooling",
         "repoCount": 5
       },
@@ -827,7 +827,7 @@
         "color": "#384d54",
         "effectiveBytes": 2936,
         "rawBytes": 2936,
-        "share": 0.00007979797631136192,
+        "share": 0.00007952762325359534,
         "layer": "Tooling",
         "repoCount": 3
       },
@@ -836,7 +836,7 @@
         "color": "#5e5086",
         "effectiveBytes": 2274,
         "rawBytes": 2274,
-        "share": 0.00006180538083516247,
+        "share": 0.00006159598613033917,
         "layer": "Data / Science",
         "repoCount": 1
       },
@@ -845,7 +845,7 @@
         "color": "#7e7eff",
         "effectiveBytes": 1656,
         "rawBytes": 1656,
-        "share": 0.00004500866783774364,
+        "share": 0.000044856179873281294,
         "layer": "Tooling",
         "repoCount": 1
       },
@@ -854,7 +854,7 @@
         "color": "#ef7a08",
         "effectiveBytes": 1470,
         "rawBytes": 1470,
-        "share": 0.00003995334645017099,
+        "share": 0.000039817985757079406,
         "layer": "Data / Science",
         "repoCount": 1
       },
@@ -863,7 +863,7 @@
         "color": "#ecdebe",
         "effectiveBytes": 1386,
         "rawBytes": 1386,
-        "share": 0.00003767029808158979,
+        "share": 0.0000375426722852463,
         "layer": "Other",
         "repoCount": 1
       },
@@ -872,7 +872,7 @@
         "color": "#007800",
         "effectiveBytes": 771,
         "rawBytes": 771,
-        "share": 0.000020955122525906008,
+        "share": 0.000020884127223611036,
         "layer": "Other",
         "repoCount": 1
       },
@@ -881,7 +881,7 @@
         "color": "#844FBA",
         "effectiveBytes": 41,
         "rawBytes": 41,
-        "share": 0.0000011143450370455855,
+        "share": 0.000001110569670775684,
         "layer": "Other",
         "repoCount": 1
       }
@@ -889,8 +889,8 @@
     "layers": [
       {
         "layer": "Systems",
-        "share": 0.49021729963531246,
-        "effectiveBytes": 16781274,
+        "share": 0.49169923436436985,
+        "effectiveBytes": 16898292,
         "topLanguages": [
           "D",
           "Rust",
@@ -899,8 +899,8 @@
       },
       {
         "layer": "Web / UI",
-        "share": 0.46826789434089433,
-        "effectiveBytes": 16029895,
+        "share": 0.4668591917084961,
+        "effectiveBytes": 16044611,
         "topLanguages": [
           "TypeScript",
           "JavaScript",
@@ -909,8 +909,8 @@
       },
       {
         "layer": "Tooling",
-        "share": 0.02276343140898117,
-        "effectiveBytes": 779245,
+        "share": 0.02266217683402202,
+        "effectiveBytes": 778834,
         "topLanguages": [
           "PowerShell",
           "Shell",
@@ -919,7 +919,7 @@
       },
       {
         "layer": "Other",
-        "share": 0.00967793094461003,
+        "share": 0.0096399667461331,
         "effectiveBytes": 331298,
         "topLanguages": [
           "Handlebars",
@@ -929,8 +929,8 @@
       },
       {
         "layer": "Data / Science",
-        "share": 0.006102800461914395,
-        "effectiveBytes": 208913,
+        "share": 0.006128792071703628,
+        "effectiveBytes": 210629,
         "topLanguages": [
           "Python",
           "Haskell",
@@ -939,8 +939,8 @@
       },
       {
         "layer": "JVM / Managed",
-        "share": 0.002970643208287654,
-        "effectiveBytes": 101692,
+        "share": 0.0030106382752752912,
+        "effectiveBytes": 103467,
         "topLanguages": [
           "C#",
           "Java"
@@ -949,20 +949,20 @@
     ]
   },
   "intent": {
-    "sampleSize": 311,
-    "botFiltered": 5,
+    "sampleSize": 310,
+    "botFiltered": 6,
     "unclassified": 110,
     "capabilities": {
-      "count": 80,
-      "share": 0.2572347266881029
+      "count": 77,
+      "share": 0.24838709677419354
     },
     "craft": {
       "count": 125,
-      "share": 0.40192926045016075
+      "share": 0.4032258064516129
     },
     "fixes": {
-      "count": 106,
-      "share": 0.3408360128617363
+      "count": 108,
+      "share": 0.34838709677419355
     },
     "examples": {
       "capabilities": [
@@ -983,7 +983,7 @@
     }
   },
   "followThrough": {
-    "totalReleases": 676,
+    "totalReleases": 678,
     "releasedRepos": 118,
     "activeNonForkRepos": 320,
     "graduatedRepos": 226,
@@ -1000,9 +1000,9 @@
     "currentActiveWeekStreak": 26,
     "longestDailyStreak": 34,
     "currentDailyStreak": 34,
-    "externalCommitShare": 0.005829941700582994,
+    "externalCommitShare": 0.005819060166886254,
     "externalCommitCount": 53,
-    "ownEcosystemCommitCount": 9038
+    "ownEcosystemCommitCount": 9055
   },
   "dates": [
     "2026-01-01",
@@ -1736,23 +1736,23 @@
     171,
     157,
     76,
-    176
+    195
   ],
   "orgHeatmapLanes": [
     {
       "org": "dev-centr",
-      "rawCommits": 3422,
-      "decayedAuc": 2228.23,
-      "share": 0.4017713163448952,
+      "rawCommits": 3434,
+      "decayedAuc": 2240.23,
+      "share": 0.4027006473000077,
       "activeDays": 166,
-      "peak30dCommits": 1126,
+      "peak30dCommits": 1131,
       "daysSinceLastCommit": 0,
       "significant": true,
       "colorIndex": 0,
       "topRepos": [
         {
           "name": "dev-centr/agent-rules",
-          "commits": 420
+          "commits": 422
         },
         {
           "name": "dev-centr/docs",
@@ -1760,7 +1760,7 @@
         },
         {
           "name": "dev-centr/devhome",
-          "commits": 291
+          "commits": 295
         },
         {
           "name": "dev-centr/devcentr.org",
@@ -2136,14 +2136,14 @@
         98,
         133,
         47,
-        89
+        101
       ]
     },
     {
       "org": "antora-supplemental",
       "rawCommits": 1665,
       "decayedAuc": 953.91,
-      "share": 0.17199909210548942,
+      "share": 0.1714734811893783,
       "activeDays": 102,
       "peak30dCommits": 819,
       "daysSinceLastCommit": 0,
@@ -2541,9 +2541,9 @@
     },
     {
       "org": "dlang-supplemental",
-      "rawCommits": 796,
-      "decayedAuc": 517.35,
-      "share": 0.09328251832696303,
+      "rawCommits": 797,
+      "decayedAuc": 518.35,
+      "share": 0.09317721532500957,
       "activeDays": 83,
       "peak30dCommits": 276,
       "daysSinceLastCommit": 0,
@@ -2936,14 +2936,14 @@
         27,
         1,
         7,
-        16
+        17
       ]
     },
     {
       "org": "FreeCLI",
       "rawCommits": 705,
       "decayedAuc": 471.97,
-      "share": 0.08510109875065713,
+      "share": 0.08484103885191673,
       "activeDays": 69,
       "peak30dCommits": 257,
       "daysSinceLastCommit": 0,
@@ -3343,7 +3343,7 @@
       "org": "HCI-Nerdz",
       "rawCommits": 639,
       "decayedAuc": 368.81,
-      "share": 0.0665002325506839,
+      "share": 0.06629701491898193,
       "activeDays": 60,
       "peak30dCommits": 301,
       "daysSinceLastCommit": 0,
@@ -3743,7 +3743,7 @@
       "org": "Desktop-Tooling",
       "rawCommits": 408,
       "decayedAuc": 265.57,
-      "share": 0.04788427667247651,
+      "share": 0.047737947420263355,
       "activeDays": 56,
       "peak30dCommits": 168,
       "daysSinceLastCommit": 0,
@@ -4141,9 +4141,9 @@
     },
     {
       "org": "AMDphreak",
-      "rawCommits": 495,
-      "decayedAuc": 247.21,
-      "share": 0.04457391046936696,
+      "rawCommits": 499,
+      "decayedAuc": 251.21,
+      "share": 0.045156731120269494,
       "activeDays": 98,
       "peak30dCommits": 115,
       "daysSinceLastCommit": 0,
@@ -4156,7 +4156,7 @@
         },
         {
           "name": "AMDphreak/.issues",
-          "commits": 113
+          "commits": 117
         },
         {
           "name": "AMDphreak/site-downloader",
@@ -4536,14 +4536,14 @@
         2,
         2,
         1,
-        8
+        12
       ]
     },
     {
       "org": "LinxPhotos",
       "rawCommits": 246,
       "decayedAuc": 130.5,
-      "share": 0.023530350669717922,
+      "share": 0.02345844442288529,
       "activeDays": 33,
       "peak30dCommits": 116,
       "daysSinceLastCommit": 5,
@@ -4943,7 +4943,7 @@
       "org": "Other (21)",
       "rawCommits": 715,
       "decayedAuc": 362.47,
-      "share": 0.06535676655323183,
+      "share": 0.06515704323189572,
       "activeDays": 87,
       "peak30dCommits": 217,
       "daysSinceLastCommit": 0,
@@ -5344,18 +5344,18 @@
   "allOrgs": [
     {
       "org": "dev-centr",
-      "rawCommits": 3422,
-      "decayedAuc": 2228.23,
-      "share": 0.4017713163448952,
+      "rawCommits": 3434,
+      "decayedAuc": 2240.23,
+      "share": 0.4027006473000077,
       "activeDays": 166,
-      "peak30dCommits": 1126,
+      "peak30dCommits": 1131,
       "daysSinceLastCommit": 0,
       "significant": true,
       "colorIndex": 0,
       "topRepos": [
         {
           "name": "dev-centr/agent-rules",
-          "commits": 420
+          "commits": 422
         },
         {
           "name": "dev-centr/docs",
@@ -5363,7 +5363,7 @@
         },
         {
           "name": "dev-centr/devhome",
-          "commits": 291
+          "commits": 295
         },
         {
           "name": "dev-centr/devcentr.org",
@@ -5739,14 +5739,14 @@
         98,
         133,
         47,
-        89
+        101
       ]
     },
     {
       "org": "antora-supplemental",
       "rawCommits": 1665,
       "decayedAuc": 953.91,
-      "share": 0.17199909210548942,
+      "share": 0.1714734811893783,
       "activeDays": 102,
       "peak30dCommits": 819,
       "daysSinceLastCommit": 0,
@@ -6144,9 +6144,9 @@
     },
     {
       "org": "dlang-supplemental",
-      "rawCommits": 796,
-      "decayedAuc": 517.35,
-      "share": 0.09328251832696303,
+      "rawCommits": 797,
+      "decayedAuc": 518.35,
+      "share": 0.09317721532500957,
       "activeDays": 83,
       "peak30dCommits": 276,
       "daysSinceLastCommit": 0,
@@ -6539,14 +6539,14 @@
         27,
         1,
         7,
-        16
+        17
       ]
     },
     {
       "org": "FreeCLI",
       "rawCommits": 705,
       "decayedAuc": 471.97,
-      "share": 0.08510109875065713,
+      "share": 0.08484103885191673,
       "activeDays": 69,
       "peak30dCommits": 257,
       "daysSinceLastCommit": 0,
@@ -6946,7 +6946,7 @@
       "org": "HCI-Nerdz",
       "rawCommits": 639,
       "decayedAuc": 368.81,
-      "share": 0.0665002325506839,
+      "share": 0.06629701491898193,
       "activeDays": 60,
       "peak30dCommits": 301,
       "daysSinceLastCommit": 0,
@@ -7346,7 +7346,7 @@
       "org": "Desktop-Tooling",
       "rawCommits": 408,
       "decayedAuc": 265.57,
-      "share": 0.04788427667247651,
+      "share": 0.047737947420263355,
       "activeDays": 56,
       "peak30dCommits": 168,
       "daysSinceLastCommit": 0,
@@ -7744,9 +7744,9 @@
     },
     {
       "org": "AMDphreak",
-      "rawCommits": 495,
-      "decayedAuc": 247.21,
-      "share": 0.04457391046936696,
+      "rawCommits": 499,
+      "decayedAuc": 251.21,
+      "share": 0.045156731120269494,
       "activeDays": 98,
       "peak30dCommits": 115,
       "daysSinceLastCommit": 0,
@@ -7759,7 +7759,7 @@
         },
         {
           "name": "AMDphreak/.issues",
-          "commits": 113
+          "commits": 117
         },
         {
           "name": "AMDphreak/site-downloader",
@@ -8139,14 +8139,14 @@
         2,
         2,
         1,
-        8
+        12
       ]
     },
     {
       "org": "LinxPhotos",
       "rawCommits": 246,
       "decayedAuc": 130.5,
-      "share": 0.023530350669717922,
+      "share": 0.02345844442288529,
       "activeDays": 33,
       "peak30dCommits": 116,
       "daysSinceLastCommit": 5,
@@ -8546,7 +8546,7 @@
       "org": "FoodTruckNerdz",
       "rawCommits": 303,
       "decayedAuc": 121.09,
-      "share": 0.02183353935623538,
+      "share": 0.021766818384150594,
       "activeDays": 42,
       "peak30dCommits": 93,
       "daysSinceLastCommit": 10,
@@ -8946,7 +8946,7 @@
       "org": "connectome-fs",
       "rawCommits": 117,
       "decayedAuc": 68.84,
-      "share": 0.012411619222347237,
+      "share": 0.012373690635224933,
       "activeDays": 29,
       "peak30dCommits": 71,
       "daysSinceLastCommit": 4,
@@ -9346,7 +9346,7 @@
       "org": "userdata-cloud",
       "rawCommits": 75,
       "decayedAuc": 49.59,
-      "share": 0.008941747611946767,
+      "share": 0.008914422583096807,
       "activeDays": 11,
       "peak30dCommits": 49,
       "daysSinceLastCommit": 13,
@@ -9742,7 +9742,7 @@
       "org": "nonprofit-resources",
       "rawCommits": 86,
       "decayedAuc": 44.79,
-      "share": 0.008076344095255691,
+      "share": 0.008051663647430233,
       "activeDays": 21,
       "peak30dCommits": 61,
       "daysSinceLastCommit": 3,
@@ -10134,7 +10134,7 @@
       "org": "RepoLab-dev",
       "rawCommits": 41,
       "decayedAuc": 23.6,
-      "share": 0.004255036596847075,
+      "share": 0.004242033657957238,
       "activeDays": 13,
       "peak30dCommits": 24,
       "daysSinceLastCommit": 0,
@@ -10530,7 +10530,7 @@
       "org": "PolyglotScan",
       "rawCommits": 22,
       "decayedAuc": 12.99,
-      "share": 0.002342693862885157,
+      "share": 0.0023355348398207574,
       "activeDays": 9,
       "peak30dCommits": 13,
       "daysSinceLastCommit": 6,
@@ -10922,7 +10922,7 @@
       "org": "gelenmedya",
       "rawCommits": 11,
       "decayedAuc": 10.62,
-      "share": 0.0019151477807630225,
+      "share": 0.001909295293013159,
       "activeDays": 5,
       "peak30dCommits": 11,
       "daysSinceLastCommit": 0,
@@ -11306,7 +11306,7 @@
       "org": "formatte",
       "rawCommits": 18,
       "decayedAuc": 10.12,
-      "share": 0.0018240231509638696,
+      "share": 0.0018184491303824238,
       "activeDays": 7,
       "peak30dCommits": 8,
       "daysSinceLastCommit": 13,
@@ -11694,7 +11694,7 @@
       "org": "dlang",
       "rawCommits": 10,
       "decayedAuc": 6.52,
-      "share": 0.0011762495022884236,
+      "share": 0.0011726550090215995,
       "activeDays": 6,
       "peak30dCommits": 6,
       "daysSinceLastCommit": 24,
@@ -12086,7 +12086,7 @@
       "org": "NerdzIndustries",
       "rawCommits": 4,
       "decayedAuc": 4,
-      "share": 0.0007212378023365446,
+      "share": 0.0007190337763886194,
       "activeDays": 1,
       "peak30dCommits": 4,
       "daysSinceLastCommit": 0,
@@ -12474,7 +12474,7 @@
       "org": "MrcSnm",
       "rawCommits": 4,
       "decayedAuc": 2.73,
-      "share": 0.0004926199363423947,
+      "share": 0.0004911145422564962,
       "activeDays": 1,
       "peak30dCommits": 4,
       "daysSinceLastCommit": 66,
@@ -12858,7 +12858,7 @@
       "org": "bp2008",
       "rawCommits": 6,
       "decayedAuc": 2.57,
-      "share": 0.0004637221928314808,
+      "share": 0.00046230510717357675,
       "activeDays": 3,
       "peak30dCommits": 6,
       "daysSinceLastCommit": 145,
@@ -13242,7 +13242,7 @@
       "org": "ThioJoe",
       "rawCommits": 4,
       "decayedAuc": 1.62,
-      "share": 0.0002912265086433142,
+      "share": 0.00029033655143406354,
       "activeDays": 1,
       "peak30dCommits": 4,
       "daysSinceLastCommit": 157,
@@ -13626,7 +13626,7 @@
       "org": "microsoft",
       "rawCommits": 3,
       "decayedAuc": 0.89,
-      "share": 0.0001608966888634987,
+      "share": 0.00016040500570984042,
       "activeDays": 3,
       "peak30dCommits": 2,
       "daysSinceLastCommit": 122,
@@ -14014,7 +14014,7 @@
       "org": "biomejs",
       "rawCommits": 2,
       "decayedAuc": 0.61,
-      "share": 0.00011073971580001966,
+      "share": 0.00011040130701681613,
       "activeDays": 2,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 134,
@@ -14398,7 +14398,7 @@
       "org": "n2ns",
       "rawCommits": 3,
       "decayedAuc": 0.6,
-      "share": 0.00010733377932639968,
+      "share": 0.0001070057787224964,
       "activeDays": 1,
       "peak30dCommits": 3,
       "daysSinceLastCommit": 280,
@@ -14782,7 +14782,7 @@
       "org": "stephane-archer",
       "rawCommits": 1,
       "decayedAuc": 0.38,
-      "share": 0.00006872030517009937,
+      "share": 0.00006851030323279997,
       "activeDays": 1,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 167,
@@ -15166,7 +15166,7 @@
       "org": "pnpm",
       "rawCommits": 2,
       "decayedAuc": 0.36,
-      "share": 0.0000652488756053905,
+      "share": 0.00006504948198730598,
       "activeDays": 2,
       "peak30dCommits": 2,
       "daysSinceLastCommit": 293,
@@ -15550,7 +15550,7 @@
       "org": "buggins",
       "rawCommits": 1,
       "decayedAuc": 0.21,
-      "share": 0.000037905392658141716,
+      "share": 0.00003778955781322069,
       "activeDays": 1,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 270,
@@ -15934,7 +15934,7 @@
       "org": "CyJay-Tech",
       "rawCommits": 1,
       "decayedAuc": 0.19,
-      "share": 0.00003496075747283768,
+      "share": 0.0000348539211195855,
       "activeDays": 1,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 284,
@@ -16318,7 +16318,7 @@
       "org": "asciidoctor",
       "rawCommits": 1,
       "decayedAuc": 0.15,
-      "share": 0.00002619097516726101,
+      "share": 0.000026110938335188293,
       "activeDays": 1,
       "peak30dCommits": 1,
       "daysSinceLastCommit": 334,

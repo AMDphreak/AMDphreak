@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="634" viewBox="0 0 860 634" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="snap-ov-title snap-ov-desc">
   <title id="snap-ov-title">Ryan Johnson (@AMDphreak) — Developer Profile Snapshot</title>
-  <desc id="snap-ov-desc">Ecosystem Architect · Systems Refiner. 66% creation &amp; craft work across D and TypeScript, 676 shipped releases across 28 orgs · 51/53 active weeks.</desc>
+  <desc id="snap-ov-desc">Ecosystem Architect · Systems Refiner. 65% creation &amp; craft work across D and TypeScript, 678 shipped releases across 28 orgs · 51/53 active weeks.</desc>
   <style>
     svg { 
       --themed-svg-snapshot-surface: #ffffff;
@@ -80,7 +80,7 @@
     <text x="132.5" y="17" text-anchor="middle" class="font-sans text-accent" font-size="11" font-weight="700">Ecosystem Architect · Systems Refiner</text>
   </g>
 
-  <text x="24" y="60" class="font-sans text-muted" font-size="12">66% creation &amp; craft work across D and TypeScript, 676 shipped releases across 28 orgs · 51/53 active weeks.</text>
+  <text x="24" y="60" class="font-sans text-muted" font-size="12">65% creation &amp; craft work across D and TypeScript, 678 shipped releases across 28 orgs · 51/53 active weeks.</text>
   <text x="24" y="79" class="font-mono text-subtle" font-size="10">Personal + 28 orgs · 2026-01-01 to 2026-12-31</text>
 
   <!-- KPI Strip -->
@@ -92,7 +92,7 @@
       </g>
       <g transform="translate(188.4, 98)">
         <rect x="0" y="0" width="154.4" height="58" rx="8" class="bg-surface-alt stroke-subtle" stroke-width="1" />
-        <text x="12" y="27" class="font-sans kpi-value">676</text>
+        <text x="12" y="27" class="font-sans kpi-value">678</text>
         <text x="12" y="45" class="font-sans kpi-label">Releases Shipped</text>
       </g>
       <g transform="translate(352.8, 98)">
@@ -132,9 +132,9 @@
           
           <defs><clipPath id="sig-bar-clip-0"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
           <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-0)"><rect x="0.00" y="0" width="217.83" height="8" class="seg-accent" /><rect x="217.83" y="0" width="6.02" height="8" class="seg-blue" /><rect x="223.86" y="0" width="4.14" height="8" class="seg-amber" /></g>
+          <g clip-path="url(#sig-bar-clip-0)"><rect x="0.00" y="0" width="217.83" height="8" class="seg-accent" /><rect x="217.83" y="0" width="6.03" height="8" class="seg-blue" /><rect x="223.86" y="0" width="4.14" height="8" class="seg-amber" /></g>
         
-          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">9,514 · 263 · 0 · 181</text>
+          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">9,531 · 264 · 0 · 181</text>
         </g>
 
         <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">High-Output Solo Architect</text>
@@ -143,19 +143,19 @@
       </g>
       <g transform="translate(0, 276)">
         <text x="36" y="22" class="font-sans text-main" font-size="12" font-weight="600">Change Intent</text>
-        <text x="36" y="38" class="font-sans text-subtle" font-size="9.5">New · Craft · Fixes (n=311)</text>
+        <text x="36" y="38" class="font-sans text-subtle" font-size="9.5">New · Craft · Fixes (n=310)</text>
 
         <g transform="translate(220, 12)">
           
           <defs><clipPath id="sig-bar-clip-1"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
           <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-1)"><rect x="0.00" y="0" width="58.65" height="8" class="seg-teal" /><rect x="58.65" y="0" width="91.64" height="8" class="seg-violet" /><rect x="150.29" y="0" width="77.71" height="8" class="seg-amber" /></g>
+          <g clip-path="url(#sig-bar-clip-1)"><rect x="0.00" y="0" width="56.63" height="8" class="seg-teal" /><rect x="56.63" y="0" width="91.94" height="8" class="seg-violet" /><rect x="148.57" y="0" width="79.43" height="8" class="seg-amber" /></g>
         
-          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">26% · 40% · 34%</text>
+          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">25% · 40% · 35%</text>
         </g>
 
         <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Balanced Feature Builder</text>
-        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">26% new · 40% craft · 34% fixes (n=311).</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">25% new · 40% craft · 35% fixes (n=310).</text>
         <line x1="24" y1="328" x2="836" y2="328" class="stroke-subtle" stroke-width="1" />
       </g>
       <g transform="translate(0, 328)">
@@ -168,11 +168,11 @@
           <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
           <g clip-path="url(#sig-bar-clip-2)"><rect x="0.00" y="0" width="161.03" height="8" class="seg-teal" /><rect x="161.03" y="0" width="66.98" height="8" class="seg-muted" /></g>
         
-          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">676 · 226 · 98%</text>
+          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">678 · 226 · 98%</text>
         </g>
 
         <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Production Shipper</text>
-        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">676 releases shipped; 98% of active repos have docs/CI.</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">678 releases shipped; 98% of active repos have docs/CI.</text>
         <line x1="24" y1="380" x2="836" y2="380" class="stroke-subtle" stroke-width="1" />
       </g>
       <g transform="translate(0, 380)">
@@ -183,7 +183,7 @@
           
           <defs><clipPath id="sig-bar-clip-3"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
           <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-3)"><rect x="0.00" y="0" width="111.77" height="8" class="seg-accent" /><rect x="111.77" y="0" width="106.77" height="8" class="seg-blue" /><rect x="218.53" y="0" width="5.19" height="8" class="seg-violet" /><rect x="223.72" y="0" width="2.21" height="8" class="seg-teal" /></g>
+          <g clip-path="url(#sig-bar-clip-3)"><rect x="0.00" y="0" width="112.11" height="8" class="seg-accent" /><rect x="112.11" y="0" width="106.44" height="8" class="seg-blue" /><rect x="218.55" y="0" width="5.17" height="8" class="seg-violet" /><rect x="223.72" y="0" width="2.20" height="8" class="seg-teal" /></g>
         
           <text x="0" y="25" class="font-mono text-muted" font-size="10.5">D · 28 orgs · 40★</text>
         </g>
@@ -219,7 +219,7 @@
     <defs><clipPath id="lang-bar-clip"><rect x="0" y="0" width="788" height="10" rx="5" /></clipPath></defs>
     <g transform="translate(12, 31)">
       <rect x="0" y="0" width="788" height="10" rx="5" class="bar-track" />
-      <g clip-path="url(#lang-bar-clip)"><rect x="0.00" y="0" width="388.24" height="10" fill="#ba595e" /><rect x="388.24" y="0" width="197.85" height="10" fill="#3178c6" /><rect x="586.09" y="0" width="109.92" height="10" fill="#f1e05a" /><rect x="696.01" y="0" width="40.66" height="10" fill="#663399" /><rect x="736.67" y="0" width="31.66" height="10" fill="#00B4AB" /><rect x="768.33" y="0" width="19.67" height="10" fill="#dea584" /></g>
+      <g clip-path="url(#lang-bar-clip)"><rect x="0.00" y="0" width="388.63" height="10" fill="#ba595e" /><rect x="388.63" y="0" width="197.35" height="10" fill="#3178c6" /><rect x="585.98" y="0" width="109.47" height="10" fill="#f1e05a" /><rect x="695.45" y="0" width="40.49" height="10" fill="#663399" /><rect x="735.94" y="0" width="31.59" height="10" fill="#00B4AB" /><rect x="767.53" y="0" width="20.47" height="10" fill="#dea584" /></g>
     </g>
 
     <g transform="translate(12, 52)">
@@ -257,7 +257,7 @@
       <g transform="translate(524, 20)">
         <circle cx="5" cy="5" r="4.5" fill="#dea584" />
         <text x="15" y="9" class="font-sans text-main" font-size="11" font-weight="600">Rust</text>
-        <text x="108" y="9" class="font-mono text-muted" font-size="10.5">2.3%</text>
+        <text x="108" y="9" class="font-mono text-muted" font-size="10.5">2.4%</text>
         <text x="154" y="9" class="font-sans text-subtle" font-size="9.5">Systems</text>
       </g>
     </g>
