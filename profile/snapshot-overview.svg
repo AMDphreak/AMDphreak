@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="634" viewBox="0 0 860 634" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="snap-ov-title snap-ov-desc">
   <title id="snap-ov-title">Ryan Johnson (@AMDphreak) — Developer Profile Snapshot</title>
-  <desc id="snap-ov-desc">Ecosystem Architect · Production Shipper. 61% creation &amp; craft work across D and TypeScript, 694 shipped releases across 29 orgs · 51/53 active weeks.</desc>
+  <desc id="snap-ov-desc">Ecosystem Architect · Production Shipper. 62% creation &amp; craft work across D and TypeScript, 697 shipped releases across 28 orgs · 51/53 active weeks.</desc>
   <style>
     svg { 
       --themed-svg-snapshot-surface: #ffffff;
@@ -80,24 +80,24 @@
     <text x="142" y="17" text-anchor="middle" class="font-sans text-accent" font-size="11" font-weight="700">Ecosystem Architect · Production Shipper</text>
   </g>
 
-  <text x="24" y="60" class="font-sans text-muted" font-size="12">61% creation &amp; craft work across D and TypeScript, 694 shipped releases across 29 orgs · 51/53 active weeks.</text>
-  <text x="24" y="79" class="font-mono text-subtle" font-size="10">Personal + 29 orgs · 2026-01-02 to 2027-01-01</text>
+  <text x="24" y="60" class="font-sans text-muted" font-size="12">62% creation &amp; craft work across D and TypeScript, 697 shipped releases across 28 orgs · 51/53 active weeks.</text>
+  <text x="24" y="79" class="font-mono text-subtle" font-size="10">Personal + 28 orgs · 2026-01-03 to 2027-01-02</text>
 
   <!-- KPI Strip -->
   
       <g transform="translate(24.0, 98)">
         <rect x="0" y="0" width="154.4" height="58" rx="8" class="bg-surface-alt stroke-subtle" stroke-width="1" />
-        <text x="12" y="27" class="font-sans kpi-value">11.8k</text>
+        <text x="12" y="27" class="font-sans kpi-value">11.9k</text>
         <text x="12" y="45" class="font-sans kpi-label">Contributions (365d)</text>
       </g>
       <g transform="translate(188.4, 98)">
         <rect x="0" y="0" width="154.4" height="58" rx="8" class="bg-surface-alt stroke-subtle" stroke-width="1" />
-        <text x="12" y="27" class="font-sans kpi-value">694</text>
+        <text x="12" y="27" class="font-sans kpi-value">697</text>
         <text x="12" y="45" class="font-sans kpi-label">Releases Shipped</text>
       </g>
       <g transform="translate(352.8, 98)">
         <rect x="0" y="0" width="154.4" height="58" rx="8" class="bg-surface-alt stroke-subtle" stroke-width="1" />
-        <text x="12" y="27" class="font-sans kpi-value">29</text>
+        <text x="12" y="27" class="font-sans kpi-value">28</text>
         <text x="12" y="45" class="font-sans kpi-label">Active Orgs</text>
       </g>
       <g transform="translate(517.2, 98)">
@@ -132,9 +132,9 @@
           
           <defs><clipPath id="sig-bar-clip-0"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
           <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-0)"><rect x="0.00" y="0" width="217.96" height="8" class="seg-accent" /><rect x="217.96" y="0" width="5.99" height="8" class="seg-blue" /><rect x="223.95" y="0" width="4.05" height="8" class="seg-amber" /></g>
+          <g clip-path="url(#sig-bar-clip-0)"><rect x="0.00" y="0" width="217.98" height="8" class="seg-accent" /><rect x="217.98" y="0" width="5.98" height="8" class="seg-blue" /><rect x="223.96" y="0" width="4.04" height="8" class="seg-amber" /></g>
         
-          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">9,902 · 272 · 0 · 184</text>
+          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">9,985 · 274 · 0 · 185</text>
         </g>
 
         <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">High-Output Solo Architect</text>
@@ -143,19 +143,19 @@
       </g>
       <g transform="translate(0, 276)">
         <text x="36" y="22" class="font-sans text-main" font-size="12" font-weight="600">Change Intent</text>
-        <text x="36" y="38" class="font-sans text-subtle" font-size="9.5">New · Craft · Fixes (n=270)</text>
+        <text x="36" y="38" class="font-sans text-subtle" font-size="9.5">New · Craft · Fixes (n=269)</text>
 
         <g transform="translate(220, 12)">
           
           <defs><clipPath id="sig-bar-clip-1"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
           <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-1)"><rect x="0.00" y="0" width="48.98" height="8" class="seg-teal" /><rect x="48.98" y="0" width="89.51" height="8" class="seg-violet" /><rect x="138.49" y="0" width="89.51" height="8" class="seg-amber" /></g>
+          <g clip-path="url(#sig-bar-clip-1)"><rect x="0.00" y="0" width="55.09" height="8" class="seg-teal" /><rect x="55.09" y="0" width="87.30" height="8" class="seg-violet" /><rect x="142.39" y="0" width="85.61" height="8" class="seg-amber" /></g>
         
-          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">21% · 39% · 39%</text>
+          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">24% · 38% · 38%</text>
         </g>
 
         <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Balanced Feature Builder</text>
-        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">21% new · 39% craft · 39% fixes (n=270).</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">24% new · 38% craft · 38% fixes (n=269).</text>
         <line x1="24" y1="328" x2="836" y2="328" class="stroke-subtle" stroke-width="1" />
       </g>
       <g transform="translate(0, 328)">
@@ -166,13 +166,13 @@
           
           <defs><clipPath id="sig-bar-clip-2"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
           <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-2)"><rect x="0.00" y="0" width="164.27" height="8" class="seg-teal" /><rect x="164.27" y="0" width="63.73" height="8" class="seg-muted" /></g>
+          <g clip-path="url(#sig-bar-clip-2)"><rect x="0.00" y="0" width="165.82" height="8" class="seg-teal" /><rect x="165.82" y="0" width="62.18" height="8" class="seg-muted" /></g>
         
-          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">694 · 232 · 97%</text>
+          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">697 · 232 · 97%</text>
         </g>
 
         <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Production Shipper</text>
-        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">694 releases shipped; 97% of active repos have docs/CI.</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">697 releases shipped; 97% of active repos have docs/CI.</text>
         <line x1="24" y1="380" x2="836" y2="380" class="stroke-subtle" stroke-width="1" />
       </g>
       <g transform="translate(0, 380)">
@@ -183,13 +183,13 @@
           
           <defs><clipPath id="sig-bar-clip-3"><rect x="0" y="0" width="228" height="8" rx="4" /></clipPath></defs>
           <rect x="0" y="0" width="228" height="8" rx="4" class="bar-track" />
-          <g clip-path="url(#sig-bar-clip-3)"><rect x="0.00" y="0" width="115.80" height="8" class="seg-accent" /><rect x="115.80" y="0" width="103.05" height="8" class="seg-blue" /><rect x="218.85" y="0" width="5.10" height="8" class="seg-violet" /><rect x="223.94" y="0" width="2.11" height="8" class="seg-teal" /></g>
+          <g clip-path="url(#sig-bar-clip-3)"><rect x="0.00" y="0" width="116.93" height="8" class="seg-accent" /><rect x="116.93" y="0" width="101.98" height="8" class="seg-blue" /><rect x="218.91" y="0" width="4.94" height="8" class="seg-violet" /><rect x="223.85" y="0" width="2.09" height="8" class="seg-teal" /></g>
         
-          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">D · 29 orgs · 40★</text>
+          <text x="0" y="25" class="font-mono text-muted" font-size="10.5">D · 28 orgs · 40★</text>
         </g>
 
         <text x="468" y="22" class="font-sans text-accent" font-size="11.5" font-weight="600">Ecosystem Systems Architect</text>
-        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">Systems 51% · Web / UI 45% · Tooling 2% across 29 orgs (40★).</text>
+        <text x="468" y="38" class="font-sans text-muted" font-size="9.5">Systems 51% · Web / UI 45% · Tooling 2% across 28 orgs (40★).</text>
         <line x1="24" y1="432" x2="836" y2="432" class="stroke-subtle" stroke-width="1" />
       </g>
       <g transform="translate(0, 432)">
@@ -219,7 +219,7 @@
     <defs><clipPath id="lang-bar-clip"><rect x="0" y="0" width="788" height="10" rx="5" /></clipPath></defs>
     <g transform="translate(12, 31)">
       <rect x="0" y="0" width="788" height="10" rx="5" class="bar-track" />
-      <g clip-path="url(#lang-bar-clip)"><rect x="0.00" y="0" width="402.39" height="10" fill="#ba595e" /><rect x="402.39" y="0" width="191.15" height="10" fill="#3178c6" /><rect x="593.54" y="0" width="105.22" height="10" fill="#f1e05a" /><rect x="698.76" y="0" width="39.31" height="10" fill="#663399" /><rect x="738.07" y="0" width="30.25" height="10" fill="#00B4AB" /><rect x="768.32" y="0" width="19.68" height="10" fill="#dea584" /></g>
+      <g clip-path="url(#lang-bar-clip)"><rect x="0.00" y="0" width="404.45" height="10" fill="#ba595e" /><rect x="404.45" y="0" width="190.03" height="10" fill="#3178c6" /><rect x="594.48" y="0" width="104.44" height="10" fill="#f1e05a" /><rect x="698.92" y="0" width="38.88" height="10" fill="#663399" /><rect x="737.80" y="0" width="30.23" height="10" fill="#00B4AB" /><rect x="768.03" y="0" width="19.97" height="10" fill="#dea584" /></g>
     </g>
 
     <g transform="translate(12, 52)">
@@ -233,13 +233,13 @@
       <g transform="translate(262, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#3178c6" />
         <text x="15" y="9" class="font-sans text-main" font-size="11" font-weight="600">TypeScript</text>
-        <text x="108" y="9" class="font-mono text-muted" font-size="10.5">22.5%</text>
+        <text x="108" y="9" class="font-mono text-muted" font-size="10.5">22.3%</text>
         <text x="154" y="9" class="font-sans text-subtle" font-size="9.5">Web / UI</text>
       </g>
       <g transform="translate(524, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#f1e05a" />
         <text x="15" y="9" class="font-sans text-main" font-size="11" font-weight="600">JavaScript</text>
-        <text x="108" y="9" class="font-mono text-muted" font-size="10.5">12.4%</text>
+        <text x="108" y="9" class="font-mono text-muted" font-size="10.5">12.2%</text>
         <text x="154" y="9" class="font-sans text-subtle" font-size="9.5">Web / UI</text>
       </g>
       <g transform="translate(0, 20)">
@@ -251,7 +251,7 @@
       <g transform="translate(262, 20)">
         <circle cx="5" cy="5" r="4.5" fill="#00B4AB" />
         <text x="15" y="9" class="font-sans text-main" font-size="11" font-weight="600">Dart</text>
-        <text x="108" y="9" class="font-mono text-muted" font-size="10.5">3.6%</text>
+        <text x="108" y="9" class="font-mono text-muted" font-size="10.5">3.5%</text>
         <text x="154" y="9" class="font-sans text-subtle" font-size="9.5">Web / UI</text>
       </g>
       <g transform="translate(524, 20)">
